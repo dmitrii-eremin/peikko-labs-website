@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Castlefolk — Rakenna. Hallitse. Valloita.",
-    "description": "Rento pikselitaiteella tehty strategiapeli: rakenna valtakunta, komenna reaaliaikaisia taisteluita, purjehdi uusille rannoille ja kohtaa kilpailevia valtakuntia, jotka pelaavat samoilla säännöillä kuin sinä. 22 karttaa, 5 kampanjaa ja sisäänrakennettu karttaeditori. Ilmainen demo Steamissa.",
+    "description": "Rento pikselitaiteella tehty strategiapeli: rakenna valtakunta, komenna reaaliaikaisia taisteluita, purjehdi uusille rannoille ja kohtaa kilpailevia valtakuntia, jotka pelaavat samoilla säännöillä kuin sinä. 26 karttaa, 5 kampanjaa, sisäänrakennettu karttaeditori ja Steam Workshop -tuki. Ilmainen demo Steamissa.",
     "ogAlt": "Castlefolk-asutus metsän ympäröimänä, ritarit koottuina nurmelle"
   },
   "langName": "Suomi",
@@ -37,11 +37,11 @@
     },
     "gather": {
       "title": "Kerää ja ruoki",
-      "text": "Kaada puuta, paimenna lampaita ja louhi kultaa. Kaikki syövät ja jokaisella rakennuksella on ylläpitokustannus, joten suurempi valtakunta tarvitsee suuremmat varastot."
+      "text": "Kaada puuta, paimenna lampaita ja louhi kultaa, ja kauppaa ylijäämä goblinkauppiaille. Kaikki syövät ja jokaisella rakennuksella on ylläpitokustannus, joten suurempi valtakunta tarvitsee suuremmat varastot."
     },
     "army": {
       "title": "Kokoa armeijasi",
-      "text": "Kouluta talonpojista sotureita, jousimiehiä, keihäsmiehiä ja munkkeja, ja pidä heidät ruokittuina, parannettuina ja pois pulasta."
+      "text": "Kouluta talonpojista sotureita, jousimiehiä, keihäsmiehiä ja munkkeja, palkkaa goblin-palkkasotureita ja pidä heidät ruokittuina, parannettuina ja pois pulasta."
     },
     "conquer": {
       "title": "Purjehdi ja valloita",
@@ -52,46 +52,54 @@
     "heading": "Mitä pääset tekemään",
     "build": {
       "title": "Rakenna",
-      "text": "Pystytä linnoja, taloja, kasarmeja, torneja, luostareita ja paljon muuta. Jokainen uusi rakennus muuttaa sen, mihin asutuksesi seuraavaksi pystyy.",
+      "text": "Pystytä linnoja, taloja, kasarmeja, torneja, luostareita ja tykkejä, jotka ampuvat itsestään, ja anna talonpoikiesi rakentaa veneitä rannalla. Jokainen uusi rakennus muuttaa sen, mihin asutuksesi seuraavaksi pystyy.",
       "imageAlt": "Rakennusvalikko auki asutuksen yllä, kaukana näkyy vihollisen linna"
     },
     "manage": {
       "title": "Hallitse",
-      "text": "Tasapainota väestö, asuminen, huolto ja sotilaallinen voima. Jokainen kouluttamasi sotilas on työntekijä, joka lakkaa keräämästä, ja kaikkien on syötävä.",
+      "text": "Tasapainota väestö, asuminen, huolto ja sotilaallinen voima. Jokainen kouluttamasi sotilas on työntekijä, joka lakkaa keräämästä, ja kaikkien on syötävä. Joutilaat talonpojat lähtevät metsästämään, kun ruokakomero tyhjenee, ja joutilaat munkit parantavat haavoittuneet omin päin.",
       "imageAlt": "Kasarmin käyttöliittymä varuskuntapaikkoineen ja yksikön koulutuspalkkeineen"
+    },
+    "trade": {
+      "title": "Käy kauppaa",
+      "text": "Goblinkauppiaat ostavat ja myyvät puuta ja lihaa kullalla, ja kiertävä kauppias poikkeaa asutuksessasi muutaman päivän välein. Käytä kultasi goblin-palkkasotureihin ja neljääntoista juomaan: parantavista keitoksista ja taistelutonikeista eliksiiriin, joka kääntää vihollissotilaan puolellesi."
     },
     "command": {
       "title": "Komenna",
-      "text": "Käskyt pysyvät voimassa: yksiköt vievät ne loppuun, ja jokaisen käskyn näet kartalla. Käske kokonainen alue raivattavaksi tai kerättäväksi ja tallenna ryhmät pikanäppäimiin.",
+      "text": "Käskyt pysyvät voimassa: yksiköt vievät ne loppuun, ja jokaisen käskyn näet kartalla. Hyökkäysliike, partiointi, aseman pitäminen tai yksikön saattaminen, käskyjen jonotus Shiftillä, joukkojen lähettäminen minikartalta ja ryhmien tallennus pikanäppäimiin.",
       "imageAlt": "Pelaaja valitsee ritariryhmiä valintasuorakulmiolla"
     },
     "fight": {
       "title": "Taistele",
-      "text": "Komenna joukkojasi reaaliaikaisissa taisteluissa hirviöitä ja kilpailevia ruhtinaita vastaan. Asemat ratkaisevat yhtä paljon kuin lukumäärä.",
+      "text": "Komenna joukkojasi reaaliaikaisissa taisteluissa hirviöitä ja kilpailevia ruhtinaita vastaan. Asemat ratkaisevat yhtä paljon kuin lukumäärä, ja selviytyneet sotilaat ansaitsevat veteraanitähtiä.",
       "imageAlt": "Ritarit taistelevat luurankosotureita ja minotaurosta vastaan puusillalla"
+    },
+    "explore": {
+      "title": "Tutki",
+      "text": "Pehmeä yösumu kätkee otukset ja kilpailijoiden kaupungit, kunnes tiedustelijasi pääsevät lähelle. Sade, tuuli ja ukkonen vyöryvät maan yli, ja tulikärpäset hohtavat pimeässä. Punasilmäiset luolat vartioivat hirviöitä ja aarteita, ja kuollut puu voi johdattaa rohkeimmat joukkosi alas Onttoon Pimeyteen: rikkaaseen palkkioon tai ilman paluuta."
     },
     "sail": {
       "title": "Purjehdi",
-      "text": "Lastaa veneeseen jopa kuusi yksikköä ja ylitä vesi. Taistele kannelta, nouse maihin vihamielisellä rannalla ja varaudu siihen, että kilpailijat tulevat kimppuusi myös meritse.",
+      "text": "Rakenna veneitä rannalla, lastaa jopa kuusi yksikköä ja ylitä vesi. Taistele kannelta, nouse maihin vihamielisellä rannalla, väistä merirosvotorneja ja varaudu siihen, että kilpailijat tulevat kimppuusi myös meritse.",
       "imageAlt": "Pieni vene, jossa on kaksi talonpoikaa, matkalla luurankosotureiden hallitsemalle saarelle"
     },
     "campaigns": {
       "title": "Kampanjat",
-      "text": "Viisi kampanjaa ja 17 karttaa: ensimmäisestä vaatimattomasta asutuksesta Hastingsin maihinnousuun, Clontarfin kentälle, Mont-Saint-Michelin kalliolle ja Gallian teille. Nopeaan peliin on lisäksi viisi erillistä karttaa."
+      "text": "Viisi kampanjaa ja 17 karttaa: ensimmäisestä vaatimattomasta asutuksesta Hastingsin maihinnousuun, Mont-Saint-Michelin kalliolle, Gallian teille ja imperiumiin, joka iskee varoittamatta. Lisäksi yhdeksän erillistä karttaa Clontarfin kentältä Hukkuneeseen kruunuun."
     },
     "create": {
       "title": "Luo",
-      "text": "Piirrä oma maailmasi sisäänrakennetulla karttaeditorilla: saaria, ylänköjä, siltoja, otuksia ja kilpailevia valtakuntia. Jaa kartta yhtenä tiedostona ja pelaa muiden tekemiä karttoja."
+      "text": "Piirrä oma maailmasi sisäänrakennetulla karttaeditorilla tai aloita satunnaisesta maastosta: saaria, ylänköjä, siltoja, otuksia, kilpailevia valtakuntia ja nimettyjä asutuksia. Julkaise se Steam Workshopiin ja selaa ja asenna muiden pelaajien karttoja suoraan pelissä."
     },
     "conquer": {
       "title": "Valloita",
-      "text": "Kasvata pienestä asutuksesta valtakunta, joka kykenee hallitsemaan koko maailmaa. Kilpailevat valtakunnat keräävät, rakentavat ja ryöstelevät samoilla säännöillä kuin sinä, joten jokainen voitto on ansaittu.",
+      "text": "Kasvata pienestä asutuksesta valtakunta, joka kykenee hallitsemaan koko maailmaa. Kilpailevat valtakunnat keräävät, rakentavat ja ryöstelevät samoilla säännöillä kuin sinä, joten jokainen voitto on ansaittu, ja jokaisella kartalla on matkalla viisi nauhaa ansaittavaksi.",
       "imageAlt": "Suuri ritarien, keihäsmiesten ja jousimiesten armeija muodostelmassa avoimella nurmella"
     }
   },
   "screenshots": {
     "heading": "Kuvakaappaukset",
-    "lede": "Kaikki alla olevat kuvat ovat pelistä sellaisena kuin se on nyt.",
+    "lede": "Kaikki alla olevat kuvat on otettu pelissä.",
     "captions": {
       "overview": "Rannikkoasutus, ritarit valmiina marssimaan",
       "build-menu": "Rakennusvalikko, horisontissa vihollisen linna",
@@ -129,7 +137,7 @@
     },
     "monsters": {
       "title": "Erämaa puree takaisin",
-      "text": "Hiidet, peikot, gnollit ja pahemmatkin pitävät hallussaan maata, jonka haluat. Osa niistä on riesa. Osa päättää retkikunnan.",
+      "text": "Hiidet, peikot, gnollit ja pahemmatkin pitävät hallussaan maata, jonka haluat. Tontut raahaavat varastetun saaliin takaisin mökkeihinsä, ja yksi sikaratsastaja voi herättää koko goblinleirin. Osa niistä on riesa. Osa päättää retkikunnan.",
       "imageAlt": "Luurankosotureita ja minotauros puolustamassa saarta sillan takana"
     },
     "highlands": {
@@ -176,7 +184,19 @@
       "campaigns": "Kampanjat ja tehtävät",
       "victory": "Voittoehdot",
       "diplomacy": "Diplomatia",
-      "technologies": "Teknologiat"
+      "technologies": "Teknologiat",
+      "fogOfWar": "Yösumu",
+      "weather": "Sää ja elävä ympäristö",
+      "caves": "Luolat ja Ontto Pimeys",
+      "workshop": "Steam Workshop ja satunnaismaasto",
+      "trading": "Kauppa ja kiertävä kauppias",
+      "potions": "Juomat",
+      "mercenaries": "Palkkasoturit",
+      "cannons": "Tykit",
+      "veterans": "Veteraanien arvot",
+      "names": "Valtakuntien ja asutusten nimet",
+      "ribbons": "Valtakunnan nauhat",
+      "achievements": "Steam-saavutukset"
     }
   },
   "cta": {
@@ -191,6 +211,7 @@
     "lede": "Kehityspäivityksiä, klippejä ja satunnaisia katastrofeja.",
     "steam": "Steam",
     "demo": "Steam-demo",
+    "workshop": "Steam Workshop",
     "youtube": "YouTube",
     "tiktok": "TikTok",
     "discord": "Discord",

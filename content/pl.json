@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Castlefolk — Buduj. Rządź. Podbijaj.",
-    "description": "Spokojna strategia w stylu pixel art: zbuduj królestwo, dowodź bitwami w czasie rzeczywistym, wypłyń ku nowym brzegom i stań naprzeciw rywalizujących królestw, które grają według tych samych zasad co ty. 22 mapy, 5 kampanii i wbudowany edytor map. Darmowe demo na Steamie.",
+    "description": "Spokojna strategia w stylu pixel art: zbuduj królestwo, dowodź bitwami w czasie rzeczywistym, wypłyń ku nowym brzegom i stań naprzeciw rywalizujących królestw, które grają według tych samych zasad co ty. 26 map, 5 kampanii, wbudowany edytor map i obsługa Steam Workshop. Darmowe demo na Steamie.",
     "ogAlt": "Osada w Castlefolk otoczona lasem, z rycerzami zgromadzonymi na trawie"
   },
   "langName": "Polski",
@@ -37,11 +37,11 @@
     },
     "gather": {
       "title": "Zbieraj i karm",
-      "text": "Ścinaj drewno, wypasaj owce i wydobywaj złoto. Wszyscy jedzą, a każdy budynek ma koszty utrzymania, więc większe królestwo potrzebuje większych zapasów."
+      "text": "Ścinaj drewno, wypasaj owce i wydobywaj złoto, a nadwyżki sprzedawaj goblińskim kupcom. Wszyscy jedzą, a każdy budynek ma koszty utrzymania, więc większe królestwo potrzebuje większych zapasów."
     },
     "army": {
       "title": "Stwórz armię",
-      "text": "Wyszkol robotników na wojowników, łuczników, włóczników i mnichów, i dbaj, by byli najedzeni, wyleczeni i z dala od kłopotów."
+      "text": "Wyszkol robotników na wojowników, łuczników, włóczników i mnichów, wynajmuj goblińskich najemników i dbaj, by byli najedzeni, wyleczeni i z dala od kłopotów."
     },
     "conquer": {
       "title": "Żegluj i podbijaj",
@@ -52,46 +52,54 @@
     "heading": "Co będziesz robić",
     "build": {
       "title": "Buduj",
-      "text": "Wznoś zamki, domy, koszary, wieże, klasztory i wiele więcej. Każdy nowy budynek otwiera przed twoją osadą kolejne możliwości.",
+      "text": "Wznoś zamki, domy, koszary, wieże, klasztory i armaty, które strzelają same, a robotnicy niech budują łodzie na brzegu. Każdy nowy budynek otwiera przed twoją osadą kolejne możliwości.",
       "imageAlt": "Menu budowy otwarte nad osadą, z zamkiem rywala widocznym w oddali"
     },
     "manage": {
       "title": "Zarządzaj",
-      "text": "Zrównoważ ludność, mieszkania, zaopatrzenie i siłę militarną. Każdy wyszkolony żołnierz to robotnik, który przestaje zbierać surowce, a wszyscy muszą jeść.",
+      "text": "Zrównoważ ludność, mieszkania, zaopatrzenie i siłę militarną. Każdy wyszkolony żołnierz to robotnik, który przestaje zbierać surowce, a wszyscy muszą jeść. Bezczynni robotnicy idą na polowanie, gdy w spiżarni robi się pusto, a bezczynni mnisi sami leczą rannych.",
       "imageAlt": "Interfejs koszar z miejscami garnizonu i paskiem postępu szkolenia jednostek"
+    },
+    "trade": {
+      "title": "Handluj",
+      "text": "Gobliński kupcy kupują i sprzedają drewno oraz mięso za złoto, a wędrowny handlarz odwiedza twoją osadę co kilka dni. Wydawaj złoto na gobliński najemników i czternaście mikstur, od leczniczych wywarów i bojowych toników po eliksir, który przeciąga wrogiego żołnierza na twoją stronę."
     },
     "command": {
       "title": "Dowodź",
-      "text": "Rozkazy się utrzymują: jednostki wykonują je do końca, a każdy rozkaz widać na mapie. Zleć oczyszczenie lub zebranie surowców z całego terytorium i zapisz grupy pod klawiszami skrótu.",
+      "text": "Rozkazy się utrzymują: jednostki wykonują je do końca, a każdy rozkaz widać na mapie. Atak w marszu, patrol, utrzymanie pozycji czy eskorta jednostki, kolejkowanie rozkazów klawiszem Shift, wysyłanie wojsk z minimapy i grupy zapisane pod klawiszami skrótu.",
       "imageAlt": "Gracz zaznacza oddziały rycerzy, przeciągając prostokąt zaznaczenia"
     },
     "fight": {
       "title": "Walcz",
-      "text": "Dowódź swoimi siłami w bitwach w czasie rzeczywistym przeciw potworom i rywalizującym władcom. Ustawienie liczy się tak samo jak liczebność.",
+      "text": "Dowódź swoimi siłami w bitwach w czasie rzeczywistym przeciw potworom i rywalizującym władcom. Ustawienie liczy się tak samo jak liczebność, a żołnierze, którzy przeżyją, zdobywają gwiazdki weterana.",
       "imageAlt": "Rycerze walczą ze szkieletowymi wojownikami i minotaurem po obu stronach drewnianego mostu"
+    },
+    "explore": {
+      "title": "Odkrywaj",
+      "text": "Delikatna nocna mgła skrywa stworzenia i wrogie miasta, dopóki twoi zwiadowcy nie podejdą blisko. Deszcz, wiatr i grzmoty przetaczają się nad krainą, a w ciemności świecą świetliki. Jaskinie o czerwonych oczach strzegą potworów i skarbów, a martwe drzewo może zaprowadzić twoich najodważniejszych żołnierzy w głąb Wydrążonej Ciemności: po bogate nagrody albo bez powrotu."
     },
     "sail": {
       "title": "Żegluj",
-      "text": "Załaduj na łódź do sześciu jednostek i przepłyń wodę. Walcz z pokładu, wysiądź na wrogim brzegu i bądź gotów, że rywale zaatakują cię także od strony morza.",
+      "text": "Buduj łodzie na brzegu, załaduj do sześciu jednostek i przepłyń wodę. Walcz z pokładu, wysiądź na wrogim brzegu, omijaj wieże piratów i bądź gotów, że rywale zaatakują cię także od strony morza.",
       "imageAlt": "Mała łódź z dwoma robotnikami płynie ku wyspie, którą trzymają szkieletowi wojownicy"
     },
     "campaigns": {
       "title": "Kampanie",
-      "text": "Pięć kampanii i 17 map: od pierwszej skromnej osady po lądowanie pod Hastings, pole bitwy pod Clontarf, skałę Mont-Saint-Michel i drogi Galii. Do tego pięć osobnych map na szybką partię."
+      "text": "Pięć kampanii i 17 map: od pierwszej skromnej osady po lądowanie pod Hastings, skałę Mont-Saint-Michel, drogi Galii i imperium, które uderza bez ostrzeżenia. Do tego dziewięć osobnych map, od pola pod Clontarf po Zatopioną Koronę."
     },
     "create": {
       "title": "Twórz",
-      "text": "Narysuj własny świat we wbudowanym edytorze map: wyspy, płaskowyże, mosty, stworzenia i rywalizujące królestwa. Udostępnij go jako jeden plik i graj na mapach stworzonych przez innych."
+      "text": "Narysuj własny świat we wbudowanym edytorze map albo zacznij od losowego terenu: wyspy, płaskowyże, mosty, stworzenia, rywalizujące królestwa i osady z nazwami. Opublikuj go w Steam Workshop, a mapy innych graczy przeglądaj i instaluj prosto w grze."
     },
     "conquer": {
       "title": "Podbijaj",
-      "text": "Zmień maleńką osadę w królestwo zdolne rządzić całym światem. Rywalizujące królestwa zbierają, budują i napadają według tych samych zasad co ty, więc każde zwycięstwo jest zasłużone.",
+      "text": "Zmień maleńką osadę w królestwo zdolne rządzić całym światem. Rywalizujące królestwa zbierają, budują i napadają według tych samych zasad co ty, więc każde zwycięstwo jest zasłużone, a na każdej mapie czeka po drodze pięć wstęg do zdobycia.",
       "imageAlt": "Wielka armia rycerzy, włóczników i łuczników ustawiona w szyku na trawie"
     }
   },
   "screenshots": {
     "heading": "Zrzuty ekranu",
-    "lede": "Wszystkie poniższe obrazy pochodzą z obecnej wersji gry.",
+    "lede": "Wszystkie poniższe obrazy zostały zrobione w grze.",
     "captions": {
       "overview": "Nadmorska osada z rycerzami gotowymi do wymarszu",
       "build-menu": "Menu budowy z zamkiem rywala na horyzoncie",
@@ -129,7 +137,7 @@
     },
     "monsters": {
       "title": "Dzicz pokazuje kły",
-      "text": "Gobliny, trolle, gnolle i gorsze stworzenia zajmują ziemie, których pragniesz. Niektóre są utrapieniem. Inne kładą kres wyprawie.",
+      "text": "Gobliny, trolle, gnolle i gorsze stworzenia zajmują ziemie, których pragniesz. Gnomy taszczą skradziony łup do swoich chatek, a jeden jeździec na świni potrafi obudzić cały goblinski obóz. Niektóre są utrapieniem. Inne kładą kres wyprawie.",
       "imageAlt": "Szkieletowi wojownicy i minotaur bronią wyspy po drugiej stronie mostu"
     },
     "highlands": {
@@ -176,7 +184,19 @@
       "campaigns": "Kampanie i cele",
       "victory": "Warunki zwycięstwa",
       "diplomacy": "Dyplomacja",
-      "technologies": "Technologie"
+      "technologies": "Technologie",
+      "fogOfWar": "Nocna mgła",
+      "weather": "Pogoda i życie w tle",
+      "caves": "Jaskinie i Wydrążona Ciemność",
+      "workshop": "Steam Workshop i losowy teren",
+      "trading": "Handel i wędrowny handlarz",
+      "potions": "Mikstury",
+      "mercenaries": "Najemnicy",
+      "cannons": "Armaty",
+      "veterans": "Stopnie weteranów",
+      "names": "Nazwy królestw i osad",
+      "ribbons": "Wstęgi królestwa",
+      "achievements": "Osiągnięcia Steam"
     }
   },
   "cta": {
@@ -191,6 +211,7 @@
     "lede": "Wieści z prac nad grą, filmy i okazjonalne katastrofy.",
     "steam": "Steam",
     "demo": "Demo na Steamie",
+    "workshop": "Steam Workshop",
     "youtube": "YouTube",
     "tiktok": "TikTok",
     "discord": "Discord",

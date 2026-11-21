@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Castlefolk — Construye. Gobierna. Conquista.",
-    "description": "Un relajado juego de estrategia pixel art: construye un reino, dirige batallas en tiempo real, navega hacia nuevas costas y enfréntate a reinos rivales que juegan con tus mismas reglas. 22 mapas, 5 campañas y un editor de mapas integrado. Demo gratis en Steam.",
+    "description": "Un relajado juego de estrategia pixel art: construye un reino, dirige batallas en tiempo real, navega hacia nuevas costas y enfréntate a reinos rivales que juegan con tus mismas reglas. 26 mapas, 5 campañas, un editor de mapas integrado y compatibilidad con Steam Workshop. Demo gratis en Steam.",
     "ogAlt": "Un asentamiento de Castlefolk rodeado de bosque, con caballeros agrupados sobre la hierba"
   },
   "langName": "Español",
@@ -37,11 +37,11 @@
     },
     "gather": {
       "title": "Reúne y alimenta",
-      "text": "Tala madera, pastorea ovejas y extrae oro. Todos comen y cada edificio tiene un coste de mantenimiento, así que un reino mayor necesita más suministros."
+      "text": "Tala madera, pastorea ovejas y extrae oro, y comercia con los excedentes con mercaderes goblin. Todos comen y cada edificio tiene un coste de mantenimiento, así que un reino mayor necesita más suministros."
     },
     "army": {
       "title": "Forma tu ejército",
-      "text": "Convierte a tus peones en guerreros, arqueros, lanceros y monjes, y mantenlos alimentados, curados y fuera de problemas."
+      "text": "Convierte a tus peones en guerreros, arqueros, lanceros y monjes, contrata mercenarios goblin y mantenlos alimentados, curados y fuera de problemas."
     },
     "conquer": {
       "title": "Navega y conquista",
@@ -52,46 +52,54 @@
     "heading": "Lo que vas a hacer",
     "build": {
       "title": "Construir",
-      "text": "Levanta castillos, casas, cuarteles, torres, monasterios y mucho más. Cada edificio que alzas cambia lo que tu asentamiento puede hacer después.",
+      "text": "Levanta castillos, casas, cuarteles, torres, monasterios y cañones que disparan solos, y haz que tus peones construyan barcos en la orilla. Cada edificio que alzas cambia lo que tu asentamiento puede hacer después.",
       "imageAlt": "El menú de construcción abierto sobre un asentamiento, con un castillo rival a lo lejos"
     },
     "manage": {
       "title": "Gestionar",
-      "text": "Equilibra población, vivienda, suministros y fuerza militar. Cada soldado que entrenas es un trabajador que deja de recolectar, y todos tienen que comer.",
+      "text": "Equilibra población, vivienda, suministros y fuerza militar. Cada soldado que entrenas es un trabajador que deja de recolectar, y todos tienen que comer. Los peones ociosos salen a cazar cuando la despensa se vacía, y los monjes ociosos curan a los heridos por su cuenta.",
       "imageAlt": "La interfaz del cuartel con las plazas de guarnición y una barra de entrenamiento de unidades"
+    },
+    "trade": {
+      "title": "Comercia",
+      "text": "Los mercaderes goblin compran y venden madera y carne por oro, y un comerciante viajero pasa por tu asentamiento cada pocos días. Gasta tu oro en mercenarios goblin y catorce pociones, desde brebajes curativos y tónicos de batalla hasta un elixir que pone a un soldado enemigo de tu lado."
     },
     "command": {
       "title": "Dirige",
-      "text": "Las órdenes se mantienen: las unidades las cumplen hasta el final y puedes ver cada una en el mapa. Ordena despejar o recolectar un territorio entero y guarda grupos en atajos de teclado.",
+      "text": "Las órdenes se mantienen: las unidades las cumplen hasta el final y puedes ver cada una en el mapa. Ataque en movimiento, patrulla, mantener una posición o escoltar a una unidad, cola de órdenes con Shift, tropas enviadas desde el minimapa y grupos guardados en atajos de teclado.",
       "imageAlt": "Un jugador seleccionando escuadras de caballeros con un rectángulo de selección"
     },
     "fight": {
       "title": "Combatir",
-      "text": "Dirige a tus fuerzas en batallas en tiempo real contra monstruos y señores rivales. La posición importa tanto como el número.",
+      "text": "Dirige a tus fuerzas en batallas en tiempo real contra monstruos y señores rivales. La posición importa tanto como el número, y los soldados que sobreviven ganan estrellas de veterano.",
       "imageAlt": "Caballeros luchando contra guerreros esqueleto y un minotauro sobre un puente de madera"
+    },
+    "explore": {
+      "title": "Explora",
+      "text": "Una suave niebla nocturna oculta criaturas y ciudades rivales hasta que tus exploradores se acercan. La lluvia, el viento y los truenos recorren la tierra, y las luciérnagas brillan en la oscuridad. Las cuevas de ojos rojos guardan monstruos y tesoros, y un árbol muerto puede llevar a tus tropas más valientes a la Oscuridad Hueca, en busca de grandes recompensas o sin regreso."
     },
     "sail": {
       "title": "Navega",
-      "text": "Sube hasta seis unidades a un barco y cruza el agua. Lucha desde la cubierta, desembarca en una costa hostil y espera que los rivales también te ataquen por mar.",
+      "text": "Construye barcos en la orilla, sube hasta seis unidades y cruza el agua. Lucha desde la cubierta, desembarca en una costa hostil, evita las torres piratas y espera que los rivales también te ataquen por mar.",
       "imageAlt": "Un pequeño bote con dos peones rumbo a una isla dominada por guerreros esqueleto"
     },
     "campaigns": {
       "title": "Campañas",
-      "text": "Cinco campañas y 17 mapas, desde tu primer humilde asentamiento hasta el desembarco de Hastings, el campo de Clontarf, la roca del Mont-Saint-Michel y los caminos de la Galia. Y cinco mapas sueltos para cuando quieras una partida rápida."
+      "text": "Cinco campañas y 17 mapas, desde tu primer humilde asentamiento hasta el desembarco de Hastings, la roca del Mont-Saint-Michel, los caminos de la Galia y un imperio que ataca sin avisar. Además, nueve mapas sueltos, del campo de Clontarf a la Corona Hundida."
     },
     "create": {
       "title": "Crea",
-      "text": "Dibuja tu propio mundo en el editor de mapas integrado, con islas, mesetas, puentes, criaturas y reinos rivales. Compártelo en un solo archivo y juega los mapas que hacen otros."
+      "text": "Dibuja tu propio mundo en el editor de mapas integrado, o genera un terreno aleatorio para empezar, con islas, mesetas, puentes, criaturas, reinos rivales y asentamientos con nombre. Publícalo en Steam Workshop y explora e instala mapas de otros jugadores sin salir del juego."
     },
     "conquer": {
       "title": "Conquistar",
-      "text": "Convierte un diminuto asentamiento en un reino capaz de gobernar el mundo entero. Los reinos rivales recolectan, construyen y atacan con las mismas reglas que tú, así que cada victoria se gana.",
+      "text": "Convierte un diminuto asentamiento en un reino capaz de gobernar el mundo entero. Los reinos rivales recolectan, construyen y atacan con las mismas reglas que tú, así que cada victoria se gana, y cada mapa tiene cinco cintas que conseguir por el camino.",
       "imageAlt": "Un gran ejército de caballeros, lanceros y arqueros formado en campo abierto"
     }
   },
   "screenshots": {
     "heading": "Capturas",
-    "lede": "Todas las imágenes son del juego tal y como se juega hoy.",
+    "lede": "Todas las imágenes de abajo están capturadas en el juego.",
     "captions": {
       "overview": "Un asentamiento costero, con los caballeros listos para marchar",
       "build-menu": "El menú de construcción, con un castillo rival en el horizonte",
@@ -129,7 +137,7 @@
     },
     "monsters": {
       "title": "La espesura muerde",
-      "text": "Goblins, trolls, gnolls y cosas peores ocupan el terreno que quieres. Algunos son una molestia. Otros acaban con la expedición.",
+      "text": "Goblins, trolls, gnolls y cosas peores ocupan el terreno que quieres. Los gnomos arrastran el botín robado hasta sus cabañas, y un jinete de cerdo puede despertar a todo un campamento goblin. Algunos son una molestia. Otros acaban con la expedición.",
       "imageAlt": "Guerreros esqueleto y un minotauro defendiendo una isla al otro lado de un puente"
     },
     "highlands": {
@@ -176,7 +184,19 @@
       "campaigns": "Campañas y objetivos",
       "victory": "Condiciones de victoria",
       "diplomacy": "Diplomacia",
-      "technologies": "Tecnologías"
+      "technologies": "Tecnologías",
+      "fogOfWar": "Niebla nocturna",
+      "weather": "Clima y vida ambiental",
+      "caves": "Cuevas y la Oscuridad Hueca",
+      "workshop": "Steam Workshop y terreno aleatorio",
+      "trading": "Comercio y un mercader viajero",
+      "potions": "Pociones",
+      "mercenaries": "Mercenarios",
+      "cannons": "Cañones",
+      "veterans": "Rangos de veterano",
+      "names": "Nombres de reinos y asentamientos",
+      "ribbons": "Cintas del reino",
+      "achievements": "Logros de Steam"
     }
   },
   "cta": {
@@ -191,6 +211,7 @@
     "lede": "Novedades de desarrollo, clips y algún que otro desastre.",
     "steam": "Steam",
     "demo": "Demo en Steam",
+    "workshop": "Steam Workshop",
     "youtube": "YouTube",
     "tiktok": "TikTok",
     "discord": "Discord",

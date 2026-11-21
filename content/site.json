@@ -67,6 +67,10 @@
       "url": "https://store.steampowered.com/app/5393060/"
     },
     {
+      "id": "workshop",
+      "url": "https://steamcommunity.com/app/5251590/workshop/"
+    },
+    {
       "id": "youtube",
       "url": "https://www.youtube.com/@PeikkoLabs"
     },
@@ -183,12 +187,18 @@
       "image": "barracks"
     },
     {
+      "id": "trade"
+    },
+    {
       "id": "command",
       "image": "select-army"
     },
     {
       "id": "fight",
       "image": "minotaur-battle"
+    },
+    {
+      "id": "explore"
     },
     {
       "id": "sail",
@@ -238,6 +248,22 @@
         {
           "id": "mapEditor",
           "status": "done"
+        },
+        {
+          "id": "fogOfWar",
+          "status": "done"
+        },
+        {
+          "id": "weather",
+          "status": "done"
+        },
+        {
+          "id": "caves",
+          "status": "done"
+        },
+        {
+          "id": "workshop",
+          "status": "done"
         }
       ]
     },
@@ -258,6 +284,14 @@
         },
         {
           "id": "buildings",
+          "status": "done"
+        },
+        {
+          "id": "trading",
+          "status": "done"
+        },
+        {
+          "id": "potions",
           "status": "done"
         }
       ]
@@ -280,6 +314,18 @@
         {
           "id": "raids",
           "status": "done"
+        },
+        {
+          "id": "mercenaries",
+          "status": "done"
+        },
+        {
+          "id": "cannons",
+          "status": "done"
+        },
+        {
+          "id": "veterans",
+          "status": "done"
         }
       ]
     },
@@ -296,6 +342,18 @@
         },
         {
           "id": "victory",
+          "status": "done"
+        },
+        {
+          "id": "names",
+          "status": "done"
+        },
+        {
+          "id": "ribbons",
+          "status": "done"
+        },
+        {
+          "id": "achievements",
           "status": "done"
         },
         {

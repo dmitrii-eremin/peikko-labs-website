@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Castlefolk — Bâtissez. Régnez. Conquérez.",
-    "description": "Un jeu de stratégie pixel art tout en détente : bâtissez un royaume, menez des batailles en temps réel, cinglez vers de nouveaux rivages et affrontez des royaumes rivaux qui jouent avec les mêmes règles que vous. 22 cartes, 5 campagnes et un éditeur de cartes intégré. Démo gratuite sur Steam.",
+    "description": "Un jeu de stratégie pixel art tout en détente : bâtissez un royaume, menez des batailles en temps réel, cinglez vers de nouveaux rivages et affrontez des royaumes rivaux qui jouent avec les mêmes règles que vous. 26 cartes, 5 campagnes, un éditeur de cartes intégré et la prise en charge du Steam Workshop. Démo gratuite sur Steam.",
     "ogAlt": "Une colonie de Castlefolk entourée de forêt, avec des chevaliers rassemblés dans l’herbe"
   },
   "langName": "Français",
@@ -37,11 +37,11 @@
     },
     "gather": {
       "title": "Récoltez et nourrissez",
-      "text": "Coupez du bois, gardez des moutons et extrayez de l’or. Tout le monde mange et chaque bâtiment a un coût d’entretien : un grand royaume exige de grandes réserves."
+      "text": "Coupez du bois, gardez des moutons et extrayez de l’or, puis échangez le surplus avec les marchands gobelins. Tout le monde mange et chaque bâtiment a un coût d’entretien : un grand royaume exige de grandes réserves."
     },
     "army": {
       "title": "Levez votre armée",
-      "text": "Formez vos ouvriers en guerriers, archers, lanciers et moines, et veillez à ce qu’ils soient nourris, soignés et loin des ennuis."
+      "text": "Formez vos ouvriers en guerriers, archers, lanciers et moines, engagez des mercenaires gobelins, et veillez à ce qu’ils soient nourris, soignés et loin des ennuis."
     },
     "conquer": {
       "title": "Naviguez et conquérez",
@@ -52,46 +52,54 @@
     "heading": "Ce qui vous attend",
     "build": {
       "title": "Bâtissez",
-      "text": "Construisez des châteaux, des maisons, des casernes, des tours, des monastères et bien plus. Chaque bâtiment ouvre de nouvelles possibilités à votre colonie.",
+      "text": "Construisez des châteaux, des maisons, des casernes, des tours, des monastères et des canons qui tirent tout seuls, et faites bâtir des bateaux sur le rivage par vos ouvriers. Chaque bâtiment ouvre de nouvelles possibilités à votre colonie.",
       "imageAlt": "Le menu de construction ouvert au-dessus d’une colonie, avec un château rival au loin"
     },
     "manage": {
       "title": "Gérez",
-      "text": "Équilibrez population, logement, vivres et puissance militaire. Chaque soldat que vous formez est un travailleur qui cesse de récolter, et tout le monde doit manger.",
+      "text": "Équilibrez population, logement, vivres et puissance militaire. Chaque soldat que vous formez est un travailleur qui cesse de récolter, et tout le monde doit manger. Les ouvriers désœuvrés partent chasser quand le garde-manger se vide, et les moines désœuvrés soignent les blessés d’eux-mêmes.",
       "imageAlt": "L’interface de la caserne avec les emplacements de garnison et une barre de progression de l’entraînement"
+    },
+    "trade": {
+      "title": "Commercez",
+      "text": "Les marchands gobelins achètent et vendent du bois et de la viande contre de l’or, et un marchand itinérant passe dans votre colonie tous les quelques jours. Dépensez votre or en mercenaires gobelins et en quatorze potions, des remèdes de soin et des toniques de combat jusqu’à un élixir qui retourne un soldat ennemi de votre côté."
     },
     "command": {
       "title": "Commandez",
-      "text": "Les ordres durent : les unités les mènent à terme et vous voyez chacun d’eux sur la carte. Ordonnez de nettoyer ou de récolter tout un territoire, et enregistrez vos groupes sur des raccourcis clavier.",
+      "text": "Les ordres durent : les unités les mènent à terme et vous voyez chacun d’eux sur la carte. Attaque en déplacement, patrouille, tenue de position ou escorte d’une unité, file d’ordres avec Maj, troupes envoyées depuis la minicarte et groupes enregistrés sur des raccourcis clavier.",
       "imageAlt": "Un joueur sélectionne des escouades de chevaliers en traçant un rectangle de sélection"
     },
     "fight": {
       "title": "Combattez",
-      "text": "Commandez vos troupes dans des batailles en temps réel contre des monstres et des seigneurs rivaux. Le placement compte autant que le nombre.",
+      "text": "Commandez vos troupes dans des batailles en temps réel contre des monstres et des seigneurs rivaux. Le placement compte autant que le nombre, et les soldats qui survivent gagnent des étoiles de vétéran.",
       "imageAlt": "Des chevaliers affrontent des guerriers squelettes et un minotaure de part et d’autre d’un pont de bois"
+    },
+    "explore": {
+      "title": "Explorez",
+      "text": "Un doux brouillard nocturne cache créatures et villes rivales tant que vos éclaireurs n’approchent pas. La pluie, le vent et le tonnerre traversent le pays, et les lucioles brillent dans le noir. Des grottes aux yeux rouges abritent monstres et trésors, et un arbre mort peut mener vos troupes les plus braves jusqu’aux Ténèbres creuses, pour de riches récompenses ou sans retour."
     },
     "sail": {
       "title": "Naviguez",
-      "text": "Embarquez jusqu’à six unités sur un bateau et traversez l’eau. Combattez depuis le pont, débarquez sur une côte hostile et attendez-vous à ce que vos rivaux arrivent aussi par la mer.",
+      "text": "Construisez des bateaux sur le rivage, embarquez jusqu’à six unités et traversez l’eau. Combattez depuis le pont, débarquez sur une côte hostile, évitez les tours de pirates et attendez-vous à ce que vos rivaux arrivent aussi par la mer.",
       "imageAlt": "Une petite barque avec deux ouvriers en route vers une île tenue par des guerriers squelettes"
     },
     "campaigns": {
       "title": "Campagnes",
-      "text": "Cinq campagnes et 17 cartes, de votre première modeste colonie au débarquement d’Hastings, au champ de Clontarf, au rocher du Mont-Saint-Michel et aux routes de la Gaule. Plus cinq cartes indépendantes pour une partie rapide."
+      "text": "Cinq campagnes et 17 cartes, de votre première modeste colonie au débarquement d’Hastings, au rocher du Mont-Saint-Michel, aux routes de la Gaule et à un empire qui frappe sans prévenir. Plus neuf cartes indépendantes, du champ de Clontarf à la Couronne engloutie."
     },
     "create": {
       "title": "Créez",
-      "text": "Dessinez votre propre monde dans l’éditeur de cartes intégré, avec îles, plateaux, ponts, créatures et royaumes rivaux. Partagez-le en un seul fichier et jouez aux cartes créées par d’autres."
+      "text": "Dessinez votre propre monde dans l’éditeur de cartes intégré, ou générez un terrain aléatoire comme point de départ, avec îles, plateaux, ponts, créatures, royaumes rivaux et colonies nommées. Publiez-le sur le Steam Workshop, et parcourez et installez les cartes d’autres joueurs directement dans le jeu."
     },
     "conquer": {
       "title": "Conquérez",
-      "text": "Faites d’une minuscule colonie un royaume capable de dominer le monde entier. Les royaumes rivaux récoltent, bâtissent et lancent des raids selon les mêmes règles que vous : chaque victoire est méritée.",
+      "text": "Faites d’une minuscule colonie un royaume capable de dominer le monde entier. Les royaumes rivaux récoltent, bâtissent et lancent des raids selon les mêmes règles que vous : chaque victoire est méritée, et chaque carte offre cinq rubans à gagner en chemin.",
       "imageAlt": "Une grande armée de chevaliers, de lanciers et d’archers en formation dans une prairie"
     }
   },
   "screenshots": {
     "heading": "Captures d’écran",
-    "lede": "Toutes les images ci-dessous montrent le jeu dans son état actuel.",
+    "lede": "Toutes les images ci-dessous sont capturées dans le jeu.",
     "captions": {
       "overview": "Une colonie côtière, avec des chevaliers prêts à partir",
       "build-menu": "Le menu de construction, avec un château rival à l’horizon",
@@ -129,7 +137,7 @@
     },
     "monsters": {
       "title": "La nature montre les crocs",
-      "text": "Gobelins, trolls, gnolls et pire encore occupent les terres que vous convoitez. Certains sont une nuisance. D’autres mettent fin à une expédition.",
+      "text": "Gobelins, trolls, gnolls et pire encore occupent les terres que vous convoitez. Les gnomes rapportent leur butin volé dans leurs cabanes, et un seul cavalier de cochon peut réveiller tout un camp gobelin. Certains sont une nuisance. D’autres mettent fin à une expédition.",
       "imageAlt": "Des guerriers squelettes et un minotaure défendent une île de l’autre côté d’un pont"
     },
     "highlands": {
@@ -176,7 +184,19 @@
       "campaigns": "Campagnes et objectifs",
       "victory": "Conditions de victoire",
       "diplomacy": "Diplomatie",
-      "technologies": "Technologies"
+      "technologies": "Technologies",
+      "fogOfWar": "Brouillard nocturne",
+      "weather": "Météo et vie ambiante",
+      "caves": "Grottes et Ténèbres creuses",
+      "workshop": "Steam Workshop et terrain aléatoire",
+      "trading": "Commerce et marchand itinérant",
+      "potions": "Potions",
+      "mercenaries": "Mercenaires",
+      "cannons": "Canons",
+      "veterans": "Grades de vétéran",
+      "names": "Noms de royaumes et de colonies",
+      "ribbons": "Rubans du royaume",
+      "achievements": "Succès Steam"
     }
   },
   "cta": {
@@ -191,6 +211,7 @@
     "lede": "Des nouvelles du développement, des vidéos et quelques catastrophes.",
     "steam": "Steam",
     "demo": "Démo Steam",
+    "workshop": "Steam Workshop",
     "youtube": "YouTube",
     "tiktok": "TikTok",
     "discord": "Discord",

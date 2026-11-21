@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Castlefolk — Bauen. Herrschen. Erobern.</title>
-  <meta name="description" content="Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 22 Karten, 5 Kampagnen und ein integrierter Karteneditor. Kostenlose Demo auf Steam.">
+  <meta name="description" content="Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 26 Karten, 5 Kampagnen, ein integrierter Karteneditor und Steam-Workshop-Unterstützung. Kostenlose Demo auf Steam.">
   <meta name="theme-color" content="#2b2118">
   <link rel="canonical" href="https://peikkolabs.com/de/">
   <link rel="alternate" hreflang="en" href="https://peikkolabs.com/">
@@ -25,14 +25,14 @@
   <meta property="og:locale" content="de_DE">
   <meta property="og:url" content="https://peikkolabs.com/de/">
   <meta property="og:title" content="Castlefolk — Bauen. Herrschen. Erobern.">
-  <meta property="og:description" content="Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 22 Karten, 5 Kampagnen und ein integrierter Karteneditor. Kostenlose Demo auf Steam.">
+  <meta property="og:description" content="Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 26 Karten, 5 Kampagnen, ein integrierter Karteneditor und Steam-Workshop-Unterstützung. Kostenlose Demo auf Steam.">
   <meta property="og:image" content="https://peikkolabs.com/static/img/og-cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Eine Castlefolk-Siedlung, von Wald umgeben, mit Rittern auf der Wiese">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Castlefolk — Bauen. Herrschen. Erobern.">
-  <meta name="twitter:description" content="Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 22 Karten, 5 Kampagnen und ein integrierter Karteneditor. Kostenlose Demo auf Steam.">
+  <meta name="twitter:description" content="Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 26 Karten, 5 Kampagnen, ein integrierter Karteneditor und Steam-Workshop-Unterstützung. Kostenlose Demo auf Steam.">
   <meta name="twitter:image" content="https://peikkolabs.com/static/img/og-cover.jpg">
 
   <link rel="icon" href="../static/img/favicon-32.png" sizes="32x32">
@@ -141,8 +141,8 @@
       <h2 class="section__title" id="pitchHeading">Ein Königreich aus einer kleinen Siedlung</h2>
       <ul class="pitch__grid">
         <li class="card reveal"><h3>Bauen und wachsen</h3><p>Beginne mit einer kleinen Siedlung und lass sie zum Königreich wachsen, Haus für Haus, Turm für Turm, Burg für Burg.</p></li>
-        <li class="card reveal"><h3>Sammeln und versorgen</h3><p>Schlage Holz, hüte Schafe und schürfe Gold. Alle wollen essen und jedes Gebäude kostet Unterhalt, also braucht ein größeres Reich größere Vorräte.</p></li>
-        <li class="card reveal"><h3>Stelle dein Heer auf</h3><p>Bilde Bauern zu Kriegern, Bogenschützen, Lanzenträgern und Mönchen aus und halte sie satt, geheilt und aus dem Ärger heraus.</p></li>
+        <li class="card reveal"><h3>Sammeln und versorgen</h3><p>Schlage Holz, hüte Schafe und schürfe Gold, und handle den Überschuss mit Goblinhändlern. Alle wollen essen und jedes Gebäude kostet Unterhalt, also braucht ein größeres Reich größere Vorräte.</p></li>
+        <li class="card reveal"><h3>Stelle dein Heer auf</h3><p>Bilde Bauern zu Kriegern, Bogenschützen, Lanzenträgern und Mönchen aus, heuere Goblin-Söldner an und halte sie satt, geheilt und aus dem Ärger heraus.</p></li>
         <li class="card reveal"><h3>Segeln und erobern</h3><p>Kämpfe gegen Monster und rivalisierende Königreiche, zu Lande und jenseits des Meeres, um die Herrschaft über die Karte.</p></li>
       </ul>
     </div>
@@ -160,7 +160,7 @@
           </div>
           <div class="band__text">
             <h3>Bauen</h3>
-            <p>Errichte Burgen, Häuser, Kasernen, Türme, Klöster und vieles mehr. Jedes neue Gebäude verändert, wozu deine Siedlung als Nächstes fähig ist.</p>
+            <p>Errichte Burgen, Häuser, Kasernen, Türme, Klöster und Kanonen, die von allein feuern, und lass deine Bauern am Ufer Boote bauen. Jedes neue Gebäude verändert, wozu deine Siedlung als Nächstes fähig ist.</p>
           </div>
         </article>
         <article class="band reveal band--flip">
@@ -171,10 +171,17 @@
           </div>
           <div class="band__text">
             <h3>Verwalten</h3>
-            <p>Halte Bevölkerung, Wohnraum, Versorgung und Militärstärke im Gleichgewicht. Jeder Soldat, den du ausbildest, ist ein Arbeiter, der nicht mehr sammelt – und alle wollen essen.</p>
+            <p>Halte Bevölkerung, Wohnraum, Versorgung und Militärstärke im Gleichgewicht. Jeder Soldat, den du ausbildest, ist ein Arbeiter, der nicht mehr sammelt – und alle wollen essen. Untätige Bauern gehen jagen, wenn die Vorratskammer sich leert, und untätige Mönche heilen Verwundete von selbst.</p>
           </div>
         </article>
-        <article class="band reveal">
+        <article class="band reveal band--text">
+          
+          <div class="band__text">
+            <h3>Handeln</h3>
+            <p>Goblinhändler kaufen und verkaufen Holz und Fleisch gegen Gold, und alle paar Tage schaut ein fahrender Händler in deiner Siedlung vorbei. Gib dein Gold für Goblin-Söldner und vierzehn Tränke aus, von Heilsäften und Kampftonika bis zu einem Elixier, das einen feindlichen Soldaten auf deine Seite zieht.</p>
+          </div>
+        </article>
+        <article class="band reveal band--flip">
           <div class="band__media">
             <img src="../static/img/select-army.webp" alt="Ein Spieler wählt Rittertrupps mit einem Auswahlrechteck aus" width="1470" height="956"
                  srcset="../static/img/select-army-thumb.webp 735w, ../static/img/select-army.webp 1470w"
@@ -182,10 +189,10 @@
           </div>
           <div class="band__text">
             <h3>Befehlen</h3>
-            <p>Befehle bleiben bestehen: Einheiten führen sie zu Ende aus und du siehst jeden auf der Karte. Befiehl, ein ganzes Gebiet zu räumen oder abzuernten, und lege Gruppen auf Hotkeys.</p>
+            <p>Befehle bleiben bestehen: Einheiten führen sie zu Ende aus und du siehst jeden auf der Karte. Angriffsmarsch, Patrouille, Stellung halten oder eine Einheit eskortieren, Befehle mit Shift in die Warteschlange legen, Truppen von der Minikarte losschicken und Gruppen auf Hotkeys legen.</p>
           </div>
         </article>
-        <article class="band reveal band--flip">
+        <article class="band reveal">
           <div class="band__media">
             <img src="../static/img/minotaur-battle.webp" alt="Ritter kämpfen auf einer Holzbrücke gegen Skelettkrieger und einen Minotaurus" width="1470" height="956"
                  srcset="../static/img/minotaur-battle-thumb.webp 735w, ../static/img/minotaur-battle.webp 1470w"
@@ -193,7 +200,14 @@
           </div>
           <div class="band__text">
             <h3>Kämpfen</h3>
-            <p>Führe deine Truppen in Echtzeitgefechten gegen Monster und rivalisierende Fürsten. Die Stellung zählt so viel wie die Zahl.</p>
+            <p>Führe deine Truppen in Echtzeitgefechten gegen Monster und rivalisierende Fürsten. Die Stellung zählt so viel wie die Zahl, und Soldaten, die überleben, verdienen Veteranensterne.</p>
+          </div>
+        </article>
+        <article class="band reveal band--flip band--text">
+          
+          <div class="band__text">
+            <h3>Erkunden</h3>
+            <p>Ein sanfter Nachtnebel verbirgt Kreaturen und rivalisierende Städte, bis deine Späher nahe kommen. Regen, Wind und Donner ziehen über das Land, und Glühwürmchen leuchten im Dunkeln. Höhlen mit roten Augen bewachen Monster und Schätze, und ein toter Baum kann deine mutigsten Truppen hinab ins Hohle Dunkel führen, für reiche Belohnung oder ohne Wiederkehr.</p>
           </div>
         </article>
         <article class="band reveal">
@@ -204,21 +218,21 @@
           </div>
           <div class="band__text">
             <h3>Segeln</h3>
-            <p>Lade bis zu sechs Einheiten auf ein Boot und überquere das Wasser. Kämpfe vom Deck aus, lande an einer feindlichen Küste und rechne damit, dass Rivalen auch über das Meer kommen.</p>
+            <p>Baue Boote am Ufer, lade bis zu sechs Einheiten ein und überquere das Wasser. Kämpfe vom Deck aus, lande an einer feindlichen Küste, meide Piratentürme und rechne damit, dass Rivalen auch über das Meer kommen.</p>
           </div>
         </article>
         <article class="band reveal band--flip band--text">
           
           <div class="band__text">
             <h3>Kampagnen</h3>
-            <p>Fünf Kampagnen mit 17 Karten, von der ersten bescheidenen Siedlung bis zur Landung bei Hastings, dem Feld von Clontarf, dem Felsen von Mont-Saint-Michel und den Straßen Galliens. Dazu fünf einzelne Karten für eine schnelle Partie.</p>
+            <p>Fünf Kampagnen mit 17 Karten, von der ersten bescheidenen Siedlung bis zur Landung bei Hastings, dem Felsen von Mont-Saint-Michel, den Straßen Galliens und einem Imperium, das ohne Vorwarnung zuschlägt. Dazu neun einzelne Karten, vom Feld von Clontarf bis zur Versunkenen Krone.</p>
           </div>
         </article>
         <article class="band reveal band--text">
           
           <div class="band__text">
             <h3>Erschaffen</h3>
-            <p>Zeichne deine eigene Welt im integrierten Karteneditor, mit Inseln, Hochebenen, Brücken, Kreaturen und rivalisierenden Königreichen. Teile sie als einzelne Datei und spiele Karten, die andere gebaut haben.</p>
+            <p>Zeichne deine eigene Welt im integrierten Karteneditor oder würfle dir zufälliges Gelände als Ausgangspunkt, mit Inseln, Hochebenen, Brücken, Kreaturen, rivalisierenden Königreichen und benannten Siedlungen. Veröffentliche sie im Steam Workshop und durchsuche und installiere Karten anderer Spieler direkt im Spiel.</p>
           </div>
         </article>
         <article class="band reveal band--flip">
@@ -229,7 +243,7 @@
           </div>
           <div class="band__text">
             <h3>Erobern</h3>
-            <p>Mache aus einer winzigen Siedlung ein Königreich, das die ganze Welt beherrschen kann. Rivalen sammeln, bauen und plündern nach denselben Regeln wie du, also ist jeder Sieg verdient.</p>
+            <p>Mache aus einer winzigen Siedlung ein Königreich, das die ganze Welt beherrschen kann. Rivalen sammeln, bauen und plündern nach denselben Regeln wie du, also ist jeder Sieg verdient, und auf jeder Karte warten fünf Bänder darauf, verdient zu werden.</p>
           </div>
         </article>
       </div>
@@ -251,7 +265,7 @@
           <img src="../static/img/minotaur-battle-thumb.webp" alt="Skelettkrieger und ein Minotaurus verteidigen eine Insel hinter einer Brücke" width="735" height="478"
                loading="lazy" decoding="async">
           <h3>Die Wildnis beißt zurück</h3>
-          <p>Goblins, Trolle, Gnolle und Schlimmeres halten genau das Land, das du willst. Manche sind ein Ärgernis. Manche beenden eine Expedition.</p>
+          <p>Goblins, Trolle, Gnolle und Schlimmeres halten genau das Land, das du willst. Gnome schleppen gestohlene Beute zurück in ihre Hütten, und ein einziger Schweinereiter kann ein ganzes Goblinlager wecken. Manche sind ein Ärgernis. Manche beenden eine Expedition.</p>
         </article>
         <article class="world__item card reveal">
           <img src="../static/img/plateau-fight-thumb.webp" alt="Terrassierte Hochebenen mit Felswänden, auf denen Einheiten gegen Vogelscheuchen kämpfen" width="735" height="478"
@@ -266,7 +280,7 @@
   <section class="shots" aria-labelledby="shotsHeading">
     <div class="wrap">
       <h2 class="section__title" id="shotsHeading">Screenshots</h2>
-      <p class="section__lede">Alle Bilder stammen aus dem Spiel in seinem heutigen Zustand.</p>
+      <p class="section__lede">Alle Bilder unten sind im Spiel aufgenommen.</p>
       <ul class="shots__grid" data-gallery>
         <li class="shots__item reveal">
           <button type="button" class="shots__btn" data-shot="0"
@@ -476,6 +490,26 @@
               <span class="rm__label">Karteneditor und Karten teilen</span>
               <span class="visually-hidden">&ndash; Fertig</span>
             </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Nebel bei Nacht</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Wetter und Atmosphäre</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Höhlen und das Hohle Dunkel</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Steam Workshop und Zufallsgelände</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
           </ul>
         </section>
         <section class="roadmap__col card reveal" aria-labelledby="rm-economy">
@@ -499,6 +533,16 @@
             <li class="rm rm--done">
               <span class="rm__mark" aria-hidden="true">&#10003;</span>
               <span class="rm__label">Gebäudeausbau</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Handel und ein fahrender Händler</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Tränke</span>
               <span class="visually-hidden">&ndash; Fertig</span>
             </li>
           </ul>
@@ -526,6 +570,21 @@
               <span class="rm__label">KI-Überfälle und Verteidigung</span>
               <span class="visually-hidden">&ndash; Fertig</span>
             </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Söldner</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Kanonen</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Veteranenränge</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
           </ul>
         </section>
         <section class="roadmap__col card reveal" aria-labelledby="rm-kingdom">
@@ -544,6 +603,21 @@
             <li class="rm rm--done">
               <span class="rm__mark" aria-hidden="true">&#10003;</span>
               <span class="rm__label">Siegbedingungen</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Namen für Reiche und Siedlungen</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Königreichsbänder</span>
+              <span class="visually-hidden">&ndash; Fertig</span>
+            </li>
+            <li class="rm rm--done">
+              <span class="rm__mark" aria-hidden="true">&#10003;</span>
+              <span class="rm__label">Steam-Erfolge</span>
               <span class="visually-hidden">&ndash; Fertig</span>
             </li>
             <li class="rm rm--planned">
@@ -587,6 +661,7 @@
       <ul class="links__list">
         <li><a class="btn btn--ghost" href="https://store.steampowered.com/app/5251590/" target="_blank" rel="noopener">Steam</a></li>
         <li><a class="btn btn--ghost" href="https://store.steampowered.com/app/5393060/" target="_blank" rel="noopener">Steam-Demo</a></li>
+        <li><a class="btn btn--ghost" href="https://steamcommunity.com/app/5251590/workshop/" target="_blank" rel="noopener">Steam Workshop</a></li>
         <li><a class="btn btn--ghost" href="https://www.youtube.com/@PeikkoLabs" target="_blank" rel="noopener">YouTube</a></li>
         <li><a class="btn btn--ghost" href="https://www.tiktok.com/@peikko.labs" target="_blank" rel="noopener">TikTok</a></li>
         <li><a class="btn btn--ghost" href="https://discord.gg/5fechDKhc" target="_blank" rel="noopener">Discord</a></li>
@@ -616,6 +691,7 @@
     <nav class="footer__links" aria-label="Bleib dabei">
       <a href="https://store.steampowered.com/app/5251590/" target="_blank" rel="noopener">Steam</a>
       <a href="https://store.steampowered.com/app/5393060/" target="_blank" rel="noopener">Steam-Demo</a>
+      <a href="https://steamcommunity.com/app/5251590/workshop/" target="_blank" rel="noopener">Steam Workshop</a>
       <a href="https://www.youtube.com/@PeikkoLabs" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.tiktok.com/@peikko.labs" target="_blank" rel="noopener">TikTok</a>
       <a href="https://discord.gg/5fechDKhc" target="_blank" rel="noopener">Discord</a>

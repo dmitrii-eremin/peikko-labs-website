@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Castlefolk — Bauen. Herrschen. Erobern.",
-    "description": "Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 22 Karten, 5 Kampagnen und ein integrierter Karteneditor. Kostenlose Demo auf Steam.",
+    "description": "Ein entspanntes Pixel-Art-Strategiespiel: Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Küsten und stelle dich rivalisierenden Königreichen, die nach denselben Regeln spielen wie du. 26 Karten, 5 Kampagnen, ein integrierter Karteneditor und Steam-Workshop-Unterstützung. Kostenlose Demo auf Steam.",
     "ogAlt": "Eine Castlefolk-Siedlung, von Wald umgeben, mit Rittern auf der Wiese"
   },
   "langName": "Deutsch",
@@ -37,11 +37,11 @@
     },
     "gather": {
       "title": "Sammeln und versorgen",
-      "text": "Schlage Holz, hüte Schafe und schürfe Gold. Alle wollen essen und jedes Gebäude kostet Unterhalt, also braucht ein größeres Reich größere Vorräte."
+      "text": "Schlage Holz, hüte Schafe und schürfe Gold, und handle den Überschuss mit Goblinhändlern. Alle wollen essen und jedes Gebäude kostet Unterhalt, also braucht ein größeres Reich größere Vorräte."
     },
     "army": {
       "title": "Stelle dein Heer auf",
-      "text": "Bilde Bauern zu Kriegern, Bogenschützen, Lanzenträgern und Mönchen aus und halte sie satt, geheilt und aus dem Ärger heraus."
+      "text": "Bilde Bauern zu Kriegern, Bogenschützen, Lanzenträgern und Mönchen aus, heuere Goblin-Söldner an und halte sie satt, geheilt und aus dem Ärger heraus."
     },
     "conquer": {
       "title": "Segeln und erobern",
@@ -52,46 +52,54 @@
     "heading": "Das erwartet dich",
     "build": {
       "title": "Bauen",
-      "text": "Errichte Burgen, Häuser, Kasernen, Türme, Klöster und vieles mehr. Jedes neue Gebäude verändert, wozu deine Siedlung als Nächstes fähig ist.",
+      "text": "Errichte Burgen, Häuser, Kasernen, Türme, Klöster und Kanonen, die von allein feuern, und lass deine Bauern am Ufer Boote bauen. Jedes neue Gebäude verändert, wozu deine Siedlung als Nächstes fähig ist.",
       "imageAlt": "Das Baumenü über einer Siedlung, in der Ferne eine feindliche Burg"
     },
     "manage": {
       "title": "Verwalten",
-      "text": "Halte Bevölkerung, Wohnraum, Versorgung und Militärstärke im Gleichgewicht. Jeder Soldat, den du ausbildest, ist ein Arbeiter, der nicht mehr sammelt – und alle wollen essen.",
+      "text": "Halte Bevölkerung, Wohnraum, Versorgung und Militärstärke im Gleichgewicht. Jeder Soldat, den du ausbildest, ist ein Arbeiter, der nicht mehr sammelt – und alle wollen essen. Untätige Bauern gehen jagen, wenn die Vorratskammer sich leert, und untätige Mönche heilen Verwundete von selbst.",
       "imageAlt": "Die Kasernen-Oberfläche mit Garnisonsplätzen und einem Ausbildungsbalken"
+    },
+    "trade": {
+      "title": "Handeln",
+      "text": "Goblinhändler kaufen und verkaufen Holz und Fleisch gegen Gold, und alle paar Tage schaut ein fahrender Händler in deiner Siedlung vorbei. Gib dein Gold für Goblin-Söldner und vierzehn Tränke aus, von Heilsäften und Kampftonika bis zu einem Elixier, das einen feindlichen Soldaten auf deine Seite zieht."
     },
     "command": {
       "title": "Befehlen",
-      "text": "Befehle bleiben bestehen: Einheiten führen sie zu Ende aus und du siehst jeden auf der Karte. Befiehl, ein ganzes Gebiet zu räumen oder abzuernten, und lege Gruppen auf Hotkeys.",
+      "text": "Befehle bleiben bestehen: Einheiten führen sie zu Ende aus und du siehst jeden auf der Karte. Angriffsmarsch, Patrouille, Stellung halten oder eine Einheit eskortieren, Befehle mit Shift in die Warteschlange legen, Truppen von der Minikarte losschicken und Gruppen auf Hotkeys legen.",
       "imageAlt": "Ein Spieler wählt Rittertrupps mit einem Auswahlrechteck aus"
     },
     "fight": {
       "title": "Kämpfen",
-      "text": "Führe deine Truppen in Echtzeitgefechten gegen Monster und rivalisierende Fürsten. Die Stellung zählt so viel wie die Zahl.",
+      "text": "Führe deine Truppen in Echtzeitgefechten gegen Monster und rivalisierende Fürsten. Die Stellung zählt so viel wie die Zahl, und Soldaten, die überleben, verdienen Veteranensterne.",
       "imageAlt": "Ritter kämpfen auf einer Holzbrücke gegen Skelettkrieger und einen Minotaurus"
+    },
+    "explore": {
+      "title": "Erkunden",
+      "text": "Ein sanfter Nachtnebel verbirgt Kreaturen und rivalisierende Städte, bis deine Späher nahe kommen. Regen, Wind und Donner ziehen über das Land, und Glühwürmchen leuchten im Dunkeln. Höhlen mit roten Augen bewachen Monster und Schätze, und ein toter Baum kann deine mutigsten Truppen hinab ins Hohle Dunkel führen, für reiche Belohnung oder ohne Wiederkehr."
     },
     "sail": {
       "title": "Segeln",
-      "text": "Lade bis zu sechs Einheiten auf ein Boot und überquere das Wasser. Kämpfe vom Deck aus, lande an einer feindlichen Küste und rechne damit, dass Rivalen auch über das Meer kommen.",
+      "text": "Baue Boote am Ufer, lade bis zu sechs Einheiten ein und überquere das Wasser. Kämpfe vom Deck aus, lande an einer feindlichen Küste, meide Piratentürme und rechne damit, dass Rivalen auch über das Meer kommen.",
       "imageAlt": "Ein kleines Boot mit zwei Bauern auf dem Weg zu einer Insel, die von Skelettkriegern gehalten wird"
     },
     "campaigns": {
       "title": "Kampagnen",
-      "text": "Fünf Kampagnen mit 17 Karten, von der ersten bescheidenen Siedlung bis zur Landung bei Hastings, dem Feld von Clontarf, dem Felsen von Mont-Saint-Michel und den Straßen Galliens. Dazu fünf einzelne Karten für eine schnelle Partie."
+      "text": "Fünf Kampagnen mit 17 Karten, von der ersten bescheidenen Siedlung bis zur Landung bei Hastings, dem Felsen von Mont-Saint-Michel, den Straßen Galliens und einem Imperium, das ohne Vorwarnung zuschlägt. Dazu neun einzelne Karten, vom Feld von Clontarf bis zur Versunkenen Krone."
     },
     "create": {
       "title": "Erschaffen",
-      "text": "Zeichne deine eigene Welt im integrierten Karteneditor, mit Inseln, Hochebenen, Brücken, Kreaturen und rivalisierenden Königreichen. Teile sie als einzelne Datei und spiele Karten, die andere gebaut haben."
+      "text": "Zeichne deine eigene Welt im integrierten Karteneditor oder würfle dir zufälliges Gelände als Ausgangspunkt, mit Inseln, Hochebenen, Brücken, Kreaturen, rivalisierenden Königreichen und benannten Siedlungen. Veröffentliche sie im Steam Workshop und durchsuche und installiere Karten anderer Spieler direkt im Spiel."
     },
     "conquer": {
       "title": "Erobern",
-      "text": "Mache aus einer winzigen Siedlung ein Königreich, das die ganze Welt beherrschen kann. Rivalen sammeln, bauen und plündern nach denselben Regeln wie du, also ist jeder Sieg verdient.",
+      "text": "Mache aus einer winzigen Siedlung ein Königreich, das die ganze Welt beherrschen kann. Rivalen sammeln, bauen und plündern nach denselben Regeln wie du, also ist jeder Sieg verdient, und auf jeder Karte warten fünf Bänder darauf, verdient zu werden.",
       "imageAlt": "Ein großes Heer aus Rittern, Speerträgern und Bogenschützen in Formation auf freiem Feld"
     }
   },
   "screenshots": {
     "heading": "Screenshots",
-    "lede": "Alle Bilder stammen aus dem Spiel in seinem heutigen Zustand.",
+    "lede": "Alle Bilder unten sind im Spiel aufgenommen.",
     "captions": {
       "overview": "Eine Küstensiedlung, die Ritter bereit zum Aufbruch",
       "build-menu": "Das Baumenü, am Horizont eine feindliche Burg",
@@ -129,7 +137,7 @@
     },
     "monsters": {
       "title": "Die Wildnis beißt zurück",
-      "text": "Goblins, Trolle, Gnolle und Schlimmeres halten genau das Land, das du willst. Manche sind ein Ärgernis. Manche beenden eine Expedition.",
+      "text": "Goblins, Trolle, Gnolle und Schlimmeres halten genau das Land, das du willst. Gnome schleppen gestohlene Beute zurück in ihre Hütten, und ein einziger Schweinereiter kann ein ganzes Goblinlager wecken. Manche sind ein Ärgernis. Manche beenden eine Expedition.",
       "imageAlt": "Skelettkrieger und ein Minotaurus verteidigen eine Insel hinter einer Brücke"
     },
     "highlands": {
@@ -176,7 +184,19 @@
       "campaigns": "Kampagnen und Aufträge",
       "victory": "Siegbedingungen",
       "diplomacy": "Diplomatie",
-      "technologies": "Technologien"
+      "technologies": "Technologien",
+      "fogOfWar": "Nebel bei Nacht",
+      "weather": "Wetter und Atmosphäre",
+      "caves": "Höhlen und das Hohle Dunkel",
+      "workshop": "Steam Workshop und Zufallsgelände",
+      "trading": "Handel und ein fahrender Händler",
+      "potions": "Tränke",
+      "mercenaries": "Söldner",
+      "cannons": "Kanonen",
+      "veterans": "Veteranenränge",
+      "names": "Namen für Reiche und Siedlungen",
+      "ribbons": "Königreichsbänder",
+      "achievements": "Steam-Erfolge"
     }
   },
   "cta": {
@@ -191,6 +211,7 @@
     "lede": "Entwicklungsnachrichten, Clips und die gelegentliche Katastrophe.",
     "steam": "Steam",
     "demo": "Steam-Demo",
+    "workshop": "Steam Workshop",
     "youtube": "YouTube",
     "tiktok": "TikTok",
     "discord": "Discord",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Castlefolk — Costruisci. Governa. Conquista.",
-    "description": "Uno strategico pixel art rilassato: costruisci un regno, comanda battaglie in tempo reale, naviga verso nuove coste e affronta regni rivali che giocano con le tue stesse regole. 22 mappe, 5 campagne e un editor di mappe integrato. Demo gratuita su Steam.",
+    "description": "Uno strategico pixel art rilassato: costruisci un regno, comanda battaglie in tempo reale, naviga verso nuove coste e affronta regni rivali che giocano con le tue stesse regole. 26 mappe, 5 campagne, un editor di mappe integrato e supporto a Steam Workshop. Demo gratuita su Steam.",
     "ogAlt": "Un insediamento di Castlefolk circondato dalla foresta, con cavalieri radunati sul prato"
   },
   "langName": "Italiano",
@@ -37,11 +37,11 @@
     },
     "gather": {
       "title": "Raccogli e sfama",
-      "text": "Taglia legna, pascola pecore ed estrai oro. Tutti mangiano e ogni edificio ha un costo di mantenimento, quindi un regno più grande ha bisogno di più scorte."
+      "text": "Taglia legna, pascola pecore ed estrai oro, e commercia le eccedenze con i mercanti goblin. Tutti mangiano e ogni edificio ha un costo di mantenimento, quindi un regno più grande ha bisogno di più scorte."
     },
     "army": {
       "title": "Raduna il tuo esercito",
-      "text": "Addestra i lavoratori come guerrieri, arcieri, lancieri e monaci, e tienili sfamati, curati e lontani dai guai."
+      "text": "Addestra i lavoratori come guerrieri, arcieri, lancieri e monaci, assolda mercenari goblin e tienili sfamati, curati e lontani dai guai."
     },
     "conquer": {
       "title": "Naviga e conquista",
@@ -52,46 +52,54 @@
     "heading": "Cosa farai",
     "build": {
       "title": "Costruisci",
-      "text": "Costruisci castelli, case, caserme, torri, monasteri e molto altro. Ogni edificio apre nuove possibilità per il tuo insediamento.",
+      "text": "Costruisci castelli, case, caserme, torri, monasteri e cannoni che sparano da soli, e fai costruire barche sulla riva ai tuoi lavoratori. Ogni edificio apre nuove possibilità per il tuo insediamento.",
       "imageAlt": "Il menu di costruzione aperto sopra un insediamento, con un castello rivale in lontananza"
     },
     "manage": {
       "title": "Gestisci",
-      "text": "Bilancia popolazione, alloggi, rifornimenti e forza militare. Ogni soldato che addestri è un lavoratore che smette di raccogliere, e tutti devono mangiare.",
+      "text": "Bilancia popolazione, alloggi, rifornimenti e forza militare. Ogni soldato che addestri è un lavoratore che smette di raccogliere, e tutti devono mangiare. I lavoratori inattivi vanno a caccia quando la dispensa si svuota, e i monaci inattivi curano i feriti da soli.",
       "imageAlt": "L’interfaccia della caserma con gli spazi della guarnigione e una barra di avanzamento dell’addestramento"
+    },
+    "trade": {
+      "title": "Commercia",
+      "text": "I mercanti goblin comprano e vendono legna e carne in cambio di oro, e un mercante viaggiatore passa dal tuo insediamento ogni pochi giorni. Spendi il tuo oro in mercenari goblin e quattordici pozioni, dai decotti curativi e dai tonici da battaglia fino a un elisir che porta dalla tua parte un soldato nemico."
     },
     "command": {
       "title": "Comanda",
-      "text": "Gli ordini restano: le unità li portano a termine e puoi vedere ognuno sulla mappa. Ordina di ripulire o raccogliere un intero territorio e salva i gruppi sui tasti rapidi.",
+      "text": "Gli ordini restano: le unità li portano a termine e puoi vedere ognuno sulla mappa. Attacco in movimento, pattuglia, mantenere una posizione o scortare un’unità, ordini in coda con Maiusc, truppe inviate dalla minimappa e gruppi salvati sui tasti rapidi.",
       "imageAlt": "Un giocatore seleziona squadre di cavalieri trascinando un rettangolo di selezione"
     },
     "fight": {
       "title": "Combatti",
-      "text": "Comanda le tue forze in battaglie in tempo reale contro mostri e signori rivali. Il posizionamento conta quanto il numero.",
+      "text": "Comanda le tue forze in battaglie in tempo reale contro mostri e signori rivali. Il posizionamento conta quanto il numero, e i soldati che sopravvivono guadagnano le stelle da veterano.",
       "imageAlt": "Cavalieri combattono contro guerrieri scheletrici e un minotauro ai lati di un ponte di legno"
+    },
+    "explore": {
+      "title": "Esplora",
+      "text": "Una morbida nebbia notturna nasconde creature e città rivali finché i tuoi esploratori non si avvicinano. Pioggia, vento e tuoni attraversano la terra, e le lucciole brillano nel buio. Grotte dagli occhi rossi custodiscono mostri e tesori, e un albero morto può condurre le tue truppe più coraggiose giù nell’Oscurità Cava, per ricche ricompense o senza ritorno."
     },
     "sail": {
       "title": "Naviga",
-      "text": "Imbarca fino a sei unità su una barca e attraversa l’acqua. Combatti dal ponte, sbarca su una costa ostile e aspettati che anche i rivali arrivino dal mare.",
+      "text": "Costruisci barche sulla riva, imbarca fino a sei unità e attraversa l’acqua. Combatti dal ponte, sbarca su una costa ostile, evita le torri dei pirati e aspettati che anche i rivali arrivino dal mare.",
       "imageAlt": "Una piccola barca con due lavoratori diretta verso un’isola tenuta da guerrieri scheletro"
     },
     "campaigns": {
       "title": "Campagne",
-      "text": "Cinque campagne e 17 mappe, dal tuo primo umile insediamento allo sbarco di Hastings, al campo di Clontarf, alla roccia di Mont-Saint-Michel e alle strade della Gallia. E cinque mappe singole per una partita veloce."
+      "text": "Cinque campagne e 17 mappe, dal tuo primo umile insediamento allo sbarco di Hastings, alla roccia di Mont-Saint-Michel, alle strade della Gallia e a un impero che colpisce senza preavviso. Più nove mappe singole, dal campo di Clontarf alla Corona Sommersa."
     },
     "create": {
       "title": "Crea",
-      "text": "Disegna il tuo mondo nell’editor di mappe integrato, con isole, altopiani, ponti, creature e regni rivali. Condividilo in un solo file e gioca le mappe create da altri."
+      "text": "Disegna il tuo mondo nell’editor di mappe integrato, oppure parti da un terreno casuale, con isole, altopiani, ponti, creature, regni rivali e insediamenti con un nome. Pubblicalo su Steam Workshop, e sfoglia e installa le mappe di altri giocatori direttamente nel gioco."
     },
     "conquer": {
       "title": "Conquista",
-      "text": "Trasforma un minuscolo insediamento in un regno capace di governare il mondo intero. I regni rivali raccolgono, costruiscono e organizzano incursioni con le tue stesse regole, quindi ogni vittoria è meritata.",
+      "text": "Trasforma un minuscolo insediamento in un regno capace di governare il mondo intero. I regni rivali raccolgono, costruiscono e organizzano incursioni con le tue stesse regole, quindi ogni vittoria è meritata, e ogni mappa ha cinque nastri da ottenere lungo la strada.",
       "imageAlt": "Un grande esercito di cavalieri, lancieri e arcieri schierato su un prato"
     }
   },
   "screenshots": {
     "heading": "Schermate",
-    "lede": "Tutte le immagini qui sotto mostrano il gioco così com’è oggi.",
+    "lede": "Tutte le immagini qui sotto sono catturate nel gioco.",
     "captions": {
       "overview": "Un insediamento costiero, con i cavalieri pronti a marciare",
       "build-menu": "Il menu di costruzione, con un castello rivale all’orizzonte",
@@ -129,7 +137,7 @@
     },
     "monsters": {
       "title": "La natura selvaggia morde",
-      "text": "Goblin, troll, gnoll e creature peggiori occupano le terre che desideri. Alcuni sono una seccatura. Altri mettono fine a una spedizione.",
+      "text": "Goblin, troll, gnoll e creature peggiori occupano le terre che desideri. Gli gnomi trascinano il bottino rubato fino alle loro capanne, e un solo cavaliere di maiale può svegliare un intero accampamento goblin. Alcuni sono una seccatura. Altri mettono fine a una spedizione.",
       "imageAlt": "Guerrieri scheletrici e un minotauro difendono un’isola oltre un ponte"
     },
     "highlands": {
@@ -176,7 +184,19 @@
       "campaigns": "Campagne e obiettivi",
       "victory": "Condizioni di vittoria",
       "diplomacy": "Diplomazia",
-      "technologies": "Tecnologie"
+      "technologies": "Tecnologie",
+      "fogOfWar": "Nebbia notturna",
+      "weather": "Meteo e vita ambientale",
+      "caves": "Grotte e l’Oscurità Cava",
+      "workshop": "Steam Workshop e terreno casuale",
+      "trading": "Commercio e un mercante viaggiatore",
+      "potions": "Pozioni",
+      "mercenaries": "Mercenari",
+      "cannons": "Cannoni",
+      "veterans": "Gradi da veterano",
+      "names": "Nomi di regni e insediamenti",
+      "ribbons": "Nastri del regno",
+      "achievements": "Obiettivi Steam"
     }
   },
   "cta": {
@@ -191,6 +211,7 @@
     "lede": "Novità sullo sviluppo, video e qualche disastro occasionale.",
     "steam": "Steam",
     "demo": "Demo su Steam",
+    "workshop": "Steam Workshop",
     "youtube": "YouTube",
     "tiktok": "TikTok",
     "discord": "Discord",
