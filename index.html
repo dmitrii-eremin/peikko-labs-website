@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indie game studio | Peikko Labs</title>
+  <meta name="description" content="Peikko Labs is an indie game studio making cozy, strategy-leaning pixel-art games. Our latest: Castlefolk, with a free demo on Steam.">
+  <meta name="theme-color" content="#141c14">
+  <link rel="canonical" href="https://peikkolabs.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Peikko Labs">
+  <meta property="og:url" content="https://peikkolabs.com/">
+  <meta property="og:title" content="Peikko Labs — indie game studio">
+  <meta property="og:description" content="Cozy, strategy-leaning pixel-art games. Our latest: Castlefolk, with a free demo on Steam.">
+  <meta property="og:image" content="https://peikkolabs.com/static/img/og-studio.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Peikko Labs troll holding a glowing potion">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Peikko Labs — indie game studio">
+  <meta name="twitter:description" content="Cozy, strategy-leaning pixel-art games. Our latest: Castlefolk, with a free demo on Steam.">
+  <meta name="twitter:image" content="https://peikkolabs.com/static/img/og-studio.png">
+
+  <link rel="icon" href="static/img/favicon-32.png" sizes="32x32">
+  <link rel="icon" href="static/img/favicon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="static/img/apple-touch-icon.png">
+
+  <link rel="preload" href="static/fonts/patrick-hand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/studio.css">
+
+  <!-- Old links to the Castlefolk page (peikkolabs.com/#features etc.) now live on its own site. -->
+  <script>
+    (function () {
+      var old = /^#(game|features|media|development|links)$/;
+      if (old.test(location.hash)) location.replace("https://castlefolk.peikkolabs.com/" + location.hash);
+    })();
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top__inner">
+    <a class="brand" href="./">
+      <img src="static/img/peikko-labs.webp" alt="" width="40" height="40">
+      <span>Peikko Labs</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <img class="hero__logo" src="static/img/peikko-labs@2x.webp" alt="The Peikko Labs troll holding a glowing potion" width="256" height="256">
+      <h1>Peikko Labs</h1>
+      <p class="hero__tagline">Small studio, big pixel worlds.</p>
+      <p class="hero__lede">We are a tiny but diligent game development studio based in Helsinki,
+        Finland. Our passion is creating games and worlds with our own rules, independent
+        of anyone but ourselves. We love it &mdash; join us on this adventure.</p>
+    </div>
+  </section>
+
+  <section class="section section--games" id="games" aria-labelledby="gamesHeading">
+    <div class="wrap">
+      <h2 class="section__title" id="gamesHeading">Our games</h2>
+
+      <ul class="games">
+        <li class="game game--featured">
+          <img class="game__shot" src="static/img/games/castlefolk/overview-thumb.webp"
+               alt="A Castlefolk settlement surrounded by forest, with knights massed on the grass"
+               width="735" height="478" decoding="async">
+          <div class="game__body">
+            <p class="game__eyebrow">Our latest game</p>
+            <h3 class="game__title"><a href="https://castlefolk.peikkolabs.com/"><img class="game__logo" src="static/img/games/castlefolk/wordmark.webp" alt="Castlefolk" width="381" height="140"></a></h3>
+            <p class="game__tagline">A relaxed pixel-art strategy game. Build a kingdom, command
+              real-time battles, sail to new shores and face rival kingdoms that play by the
+              same rules as you.</p>
+            <div class="game__foot">
+              <span class="badge">Free demo on Steam</span>
+              <span class="badge">26 maps &middot; 5 campaigns</span>
+            </div>
+            <div class="game__actions">
+              <a class="btn btn--primary" href="https://store.steampowered.com/app/5393060/" target="_blank" rel="noopener">Play the free demo</a>
+              <a class="btn btn--light" href="https://store.steampowered.com/app/5251590/" target="_blank" rel="noopener">Wishlist on Steam</a>
+            </div>
+          </div>
+        </li>
+        <li class="game">
+          <img class="game__shot" src="static/img/games/shards-of-aetherion/cover.webp"
+               alt="A glowing cave with hanging vines, where a hooded sorcerer faces a giant wasp"
+               width="735" height="368" loading="lazy" decoding="async">
+          <div class="game__body">
+            <h3 class="game__title"><a href="https://peikko-labs.itch.io/shards-of-aetherion" target="_blank" rel="noopener">Shards of Aetherion</a></h3>
+            <p class="game__tagline">A dark fantasy metroidvania about a fallen sorcerer.</p>
+            <div class="game__foot">
+              <span class="badge">Released</span><span class="badge">Windows</span>
+            </div>
+          </div>
+        </li>
+        <li class="game">
+          <img class="game__shot" src="static/img/games/watch-your-step/cover.webp"
+               alt="A pixel-art forest of bridges and ponds, with a hero walking among blue mushrooms"
+               width="735" height="368" loading="lazy" decoding="async">
+          <div class="game__body">
+            <h3 class="game__title"><a href="https://peikko-labs.itch.io/watch-your-step" target="_blank" rel="noopener">Watch your step</a></h3>
+            <p class="game__tagline">Be careful with your mushrooms!</p>
+            <div class="game__foot">
+              <span class="badge">Released</span><span class="badge">Play in browser</span>
+            </div>
+          </div>
+        </li>
+        <li class="game">
+          <img class="game__shot" src="static/img/games/flappy-bat-neo/cover.webp"
+               alt="The Flappy Bat Neo title screen with Play and Credits buttons"
+               width="735" height="368" loading="lazy" decoding="async">
+          <div class="game__body">
+            <h3 class="game__title"><a href="https://peikko-labs.itch.io/flappy-bat-neo" target="_blank" rel="noopener">Flappy Bat Neo</a></h3>
+            <p class="game__tagline">A simple flappy-bird-like game, starring a bat.</p>
+            <div class="game__foot">
+              <span class="badge">Released</span><span class="badge">Play in browser</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutHeading">
+    <div class="wrap about">
+      <h2 class="section__title" id="aboutHeading">About the studio</h2>
+      <p>It all comes down to a passion for making games. That passion brought us into game
+        development back in 2004, and it has never let go. In the years since, we have made
+        many dozens of different games, in all kinds of configurations and at several game
+        studios &mdash; big projects and small ones, serious and silly. Every one of them
+        taught us something about what makes a game a pleasure to play, and about what it
+        really takes to finish one and put it in front of people.</p>
+      <p>The story of Peikko Labs itself began in 2017, when we started work on our first
+        game under that name. It went by a slightly different title back then, but the idea
+        behind it was already there: to build games and worlds with our own rules, on our own
+        terms, together with the people who play them. That idea has been the thread through
+        everything we have made since.</p>
+      <p>Today we are based in Helsinki, Finland, and we are still doing what we set out to
+        do: making games we would want to play, at an honest, unhurried pace. Castlefolk,
+        Shards of Aetherion, Watch your step and Flappy Bat Neo are all chapters of that
+        story, and we are not done yet. Follow along on the channels below &mdash; we would
+        love to hear what you think.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="contact" aria-labelledby="contactHeading">
+    <div class="wrap">
+      <h2 class="section__title" id="contactHeading">Say hello</h2>
+      <p class="section__lede">Find our games, follow along or send us a note.</p>
+      <ul class="contact__list">
+        <li><a class="btn" href="https://store.steampowered.com/search/?developer=Peikko%20Labs" target="_blank" rel="noopener">Steam</a></li>
+        <li><a class="btn" href="https://peikko-labs.itch.io" target="_blank" rel="noopener">itch.io</a></li>
+        <li><a class="btn" href="https://www.youtube.com/@PeikkoLabs" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a class="btn" href="https://www.tiktok.com/@peikko.labs" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a class="btn" href="mailto:peikko.labs@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>&copy; 2026 Peikko Labs</p>
+    <p><a href="https://castlefolk.peikkolabs.com/">Castlefolk &#8599;</a></p>
+  </div>
+</footer>
+</body>
+</html>

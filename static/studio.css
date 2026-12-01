@@ -1,0 +1,489 @@
+/* Peikko Labs studio page — "forest lab".
+   Palette taken from the logo: moss and bark, warm gold lettering, glowing potion teal.
+   Ember orange is the Castlefolk accent, kept as a quiet family tie. */
+
+:root {
+  --cream: #f8f1de;
+  --parchment: #efe3c4;
+  --parchment-dim: #e2d3ae;
+  --ink: #2b2118;
+  --ink-soft: #4a3c2c;
+  --wood-dark: #8a6a43;
+  --teal-deep: #1f5459;
+  --bg: #141c14;
+  --panel: #1d281c;
+  --panel-hi: #243222;
+  --line: #2f4029;
+  --bark: #5a3d24;
+  --text: #f3ead2;
+  --muted: #b9b096;
+  --gold: #e8c27a;
+  --potion: #5fe0d0;
+  --ember: #ee7043;
+  --ember-hi: #f58a60;
+  --on-ember: #1a120c;
+
+  --wrap: 68rem;
+  --radius: 12px;
+  --gap: clamp(1rem, 3vw, 2rem);
+  --section-y: clamp(3rem, 8vw, 6rem);
+
+  --font-display: "Patrick Hand", "Segoe UI", system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@font-face {
+  font-family: "Patrick Hand";
+  src: url("fonts/patrick-hand.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0100-017F, U+2010-205E, U+20AC, U+2122;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+  -webkit-text-size-adjust: 100%;
+  background: var(--cream);
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.96rem + 0.2vw, 1.075rem);
+  line-height: 1.65;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: var(--bark);
+  margin: 0 0 0.5em;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0 0 1em;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--teal-deep);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.wrap {
+  width: min(100% - 2 * var(--gap), var(--wrap));
+  margin-inline: auto;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  z-index: 10;
+  padding: 0.5rem 0.9rem;
+  background: var(--gold);
+  color: var(--on-ember);
+  border-radius: 6px;
+}
+.skip:focus {
+  left: 0.5rem;
+}
+
+/* ---------- header ---------- */
+
+.top {
+  padding-block: 0.9rem;
+  background: var(--bg);
+  border-bottom: 3px solid var(--bark);
+}
+.top__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.top nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+.top nav a {
+  color: var(--muted);
+  text-decoration: none;
+  padding-block: 0.3rem;
+  border-bottom: 2px solid transparent;
+}
+.top nav a:hover {
+  color: var(--text);
+  border-bottom-color: var(--potion);
+}
+
+/* ---------- buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.3rem;
+  border: 2px solid var(--wood-dark);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.btn:hover {
+  border-color: var(--bark);
+  background: var(--cream);
+  transform: translateY(-2px);
+}
+.btn--primary {
+  background: var(--ember);
+  border-color: var(--ember);
+  color: var(--on-ember);
+}
+.btn--primary:hover {
+  background: var(--ember-hi);
+  border-color: var(--ember-hi);
+}
+
+/* ---------- hero ---------- */
+
+/* Kept short on purpose: the game cards should start above the fold. */
+.hero {
+  padding-block: clamp(1.25rem, 3vw, 1.75rem) clamp(1rem, 2.5vw, 1.5rem);
+  text-align: center;
+  background: linear-gradient(var(--cream), var(--parchment));
+}
+.hero__logo {
+  width: 6rem;
+  height: 6rem;
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  border: 3px solid var(--bark);
+  box-shadow: 0 4px 0 rgba(43, 33, 24, 0.18);
+}
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 3.5rem);
+  margin-bottom: 0.1em;
+}
+.hero__tagline {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
+  color: var(--teal-deep);
+  margin-bottom: 0.5em;
+}
+.hero__lede {
+  max-width: 48rem;
+  margin: 0 auto 0;
+  color: var(--ink-soft);
+}
+
+/* ---------- sections ---------- */
+
+.section {
+  padding-block: var(--section-y);
+}
+.section--games {
+  padding-top: 0.5rem;
+  background: var(--parchment);
+}
+.section--alt {
+  background: var(--parchment-dim);
+  border-block: 1px solid var(--wood-dark);
+}
+.section__title {
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+}
+.section__lede {
+  color: var(--ink-soft);
+  max-width: 40rem;
+  margin-bottom: 2rem;
+}
+.section--games .section__title {
+  text-align: center;
+  margin-bottom: 0.4em;
+}
+
+/* ---------- game cards ---------- */
+
+.games {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap);
+}
+@media (min-width: 560px) {
+  .games { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+  .games { grid-template-columns: repeat(3, 1fr); }
+}
+.game {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 3px solid var(--bark);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 5px 0 rgba(43, 33, 24, 0.22);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.game:hover,
+.game:focus-within {
+  transform: translateY(-4px);
+  border-color: var(--ember);
+  box-shadow: 0 9px 0 rgba(43, 33, 24, 0.22);
+}
+.game__shot {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  width: 100%;
+  border-bottom: 3px solid var(--bark);
+}
+.game__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+  padding: 0.85rem 1rem 1rem;
+}
+.game__logo {
+  display: block;
+  width: 7.5rem;
+  height: auto;
+  margin: -0.45rem 0 -0.3rem -0.75rem; /* wordmark has transparent padding */
+}
+.game__title {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+/* Stretched link: the title link covers the whole card, so the card is one tap target. */
+.game__title a {
+  color: var(--gold);
+  text-decoration: none;
+}
+.game__title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.game__tagline {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.game__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.6rem;
+  margin-top: auto;
+  padding-top: 0.3rem;
+}
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.7rem;
+  border: 1.5px solid var(--potion);
+  border-radius: 999px;
+  color: var(--potion);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+.game__steam {
+  position: relative; /* above the stretched link */
+  z-index: 1;
+  font-size: 0.85rem;
+  color: var(--potion);
+}
+
+/* Featured: the main, latest game gets the full width and a roomier layout. */
+.game--featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  border-width: 4px;
+}
+.game--featured .game__shot {
+  height: 100%;
+  min-height: 15rem;
+  aspect-ratio: auto;
+  border-bottom: 0;
+  border-right: 3px solid var(--bark);
+}
+.game--featured .game__body {
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 1.5rem 1.75rem;
+}
+.game--featured .game__logo {
+  width: 14rem;
+  margin: -0.5rem 0 -0.4rem -1.1rem;
+}
+.game--featured .game__tagline {
+  font-size: 1.05rem;
+  color: var(--text);
+}
+.game__eyebrow {
+  margin: 0;
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.game__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+.game__actions .btn {
+  position: relative; /* above the stretched link */
+  z-index: 1;
+  font-size: 1.1rem;
+  padding: 0.55rem 1.1rem;
+}
+.btn--light {
+  color: var(--text);
+  border-color: var(--wood-dark);
+}
+.btn--light:hover {
+  color: var(--text);
+  background: var(--panel-hi);
+  border-color: var(--gold);
+}
+@media (max-width: 720px) {
+  .game--featured {
+    grid-template-columns: 1fr;
+  }
+  .game--featured .game__shot {
+    min-height: 0;
+    aspect-ratio: 2 / 1;
+    border-right: 0;
+    border-bottom: 3px solid var(--bark);
+  }
+}
+@media (max-width: 480px) {
+  .game__actions .btn {
+    width: 100%;
+  }
+}
+
+/* ---------- about ---------- */
+
+.about p {
+  max-width: 42rem;
+  font-size: 1.1rem;
+}
+
+/* ---------- contact ---------- */
+
+.contact__list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- footer ---------- */
+
+.foot {
+  padding-block: 2rem;
+  background: var(--bg);
+  border-top: 3px solid var(--bark);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.foot__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+.foot p {
+  margin: 0;
+}
+.foot a {
+  color: var(--potion);
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 480px) {
+  .top__inner {
+    justify-content: center;
+  }
+  .btn {
+    width: 100%;
+  }
+  .contact__list li {
+    flex: 1 1 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
