@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Indie game studio | Peikko Labs",
+    "description": "Peikko Labs is an indie game studio in Helsinki, Finland. Our latest game: Castlefolk, a pixel-art strategy game with a free demo on Steam.",
+    "ogTitle": "Peikko Labs — indie game studio",
+    "ogDescription": "Small studio, big pixel worlds. Our latest game: Castlefolk, with a free demo on Steam."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main",
+    "games": "Games",
+    "about": "About",
+    "contact": "Contact",
+    "chooseLanguage": "Choose a language",
+    "home": "Peikko Labs home"
+  },
+  "hero": {
+    "logoAlt": "The Peikko Labs troll holding a glowing potion",
+    "tagline": "Small studio, big pixel worlds.",
+    "lede": "We are a tiny but diligent game development studio based in Helsinki, Finland. Our passion is creating games and worlds with our own rules, independent of anyone but ourselves. We love it — join us on this adventure."
+  },
+  "games": {
+    "heading": "Our games",
+    "latest": "Our latest game",
+    "play": "Play the free demo",
+    "wishlist": "Wishlist on Steam",
+    "badges": {
+      "demo": "Free demo on Steam",
+      "content": "26 maps · 5 campaigns",
+      "released": "Released",
+      "windows": "Windows",
+      "browser": "Play in browser"
+    },
+    "castlefolk": {
+      "imageAlt": "A Castlefolk settlement surrounded by forest, with knights massed on the grass",
+      "tagline": "A relaxed pixel-art strategy game. Build a kingdom, command real-time battles, sail to new shores and face rival kingdoms that play by the same rules as you."
+    },
+    "shards": {
+      "imageAlt": "A glowing cave with hanging vines, where a hooded sorcerer faces a giant wasp",
+      "tagline": "A dark fantasy metroidvania about a fallen sorcerer."
+    },
+    "watch": {
+      "imageAlt": "A pixel-art forest of bridges and ponds, with a hero walking among blue mushrooms",
+      "tagline": "Be careful with your mushrooms!"
+    },
+    "flappy": {
+      "imageAlt": "The Flappy Bat Neo title screen with Play and Credits buttons",
+      "tagline": "A simple flappy-bird-like game, starring a bat."
+    }
+  },
+  "about": {
+    "heading": "About the studio",
+    "p1": "It all comes down to a passion for making games. That passion brought us into game development back in 2004, and it has never let go. In the years since, we have made many dozens of different games, in all kinds of configurations and at several game studios — big projects and small ones, serious and silly. Every one of them taught us something about what makes a game a pleasure to play, and about what it really takes to finish one and put it in front of people.",
+    "p2": "The story of Peikko Labs itself began in 2017, when we started work on our first game under that name. It went by a slightly different title back then, but the idea behind it was already there: to build games and worlds with our own rules, on our own terms, together with the people who play them. That idea has been the thread through everything we have made since.",
+    "p3": "Today we are based in Helsinki, Finland, and we are still doing what we set out to do: making games we would want to play, at an honest, unhurried pace. Castlefolk, Shards of Aetherion, Watch your step and Flappy Bat Neo are all chapters of that story, and we are not done yet. Follow along on the channels below — we would love to hear what you think."
+  },
+  "contact": {
+    "heading": "Say hello",
+    "lede": "Find our games, follow along or send us a note.",
+    "steam": "Steam",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "email": "Email"
+  },
+  "footer": {
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "This page is also available in {language}.",
+    "switch": "Switch to {language}",
+    "dismiss": "Dismiss"
+  }
+}

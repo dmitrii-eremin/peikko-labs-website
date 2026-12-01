@@ -1,0 +1,70 @@
+{
+  "_comment": "Language-independent configuration. Translated copy lives in content/<lang>.json. Run: node tools/gen.mjs",
+  "origin": "https://peikkolabs.com",
+  "castlefolkOrigin": "https://castlefolk.peikkolabs.com",
+  "defaultLang": "en",
+  "languages": [
+    {
+      "code": "en",
+      "path": "/",
+      "name": "English"
+    },
+    {
+      "code": "ru",
+      "path": "/ru/",
+      "name": "Русский"
+    },
+    {
+      "code": "fi",
+      "path": "/fi/",
+      "name": "Suomi"
+    },
+    {
+      "code": "es",
+      "path": "/es/",
+      "name": "Español"
+    },
+    {
+      "code": "de",
+      "path": "/de/",
+      "name": "Deutsch"
+    },
+    {
+      "code": "ja",
+      "path": "/ja/",
+      "name": "日本語"
+    },
+    {
+      "code": "fr",
+      "path": "/fr/",
+      "name": "Français"
+    },
+    {
+      "code": "pt-BR",
+      "path": "/pt-BR/",
+      "name": "Português (Brasil)"
+    },
+    {
+      "code": "pl",
+      "path": "/pl/",
+      "name": "Polski"
+    },
+    {
+      "code": "it",
+      "path": "/it/",
+      "name": "Italiano"
+    }
+  ],
+  "urls": {
+    "steamDeveloper": "https://store.steampowered.com/search/?developer=Peikko%20Labs",
+    "itch": "https://peikko-labs.itch.io",
+    "youtube": "https://www.youtube.com/@PeikkoLabs",
+    "tiktok": "https://www.tiktok.com/@peikko.labs",
+    "email": "mailto:peikko.labs@gmail.com",
+    "castlefolkSteam": "https://store.steampowered.com/app/5251590/",
+    "castlefolkDemo": "https://store.steampowered.com/app/5393060/",
+    "shards": "https://peikko-labs.itch.io/shards-of-aetherion",
+    "watch": "https://peikko-labs.itch.io/watch-your-step",
+    "flappy": "https://peikko-labs.itch.io/flappy-bat-neo"
+  }
+}

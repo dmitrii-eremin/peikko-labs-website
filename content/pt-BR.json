@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Estúdio de jogos indie | Peikko Labs",
+    "description": "A Peikko Labs é um estúdio de jogos independente de Helsinque, Finlândia. Nosso jogo mais recente é Castlefolk, um jogo de estratégia em pixel art com demo grátis na Steam.",
+    "ogTitle": "Peikko Labs — estúdio de jogos indie",
+    "ogDescription": "Estúdio pequeno, grandes mundos de pixels. Nosso jogo mais recente, Castlefolk, com demo grátis na Steam."
+  },
+  "nav": {
+    "skip": "Pular para o conteúdo",
+    "main": "Principal",
+    "games": "Jogos",
+    "about": "Sobre",
+    "contact": "Contato",
+    "chooseLanguage": "Escolher um idioma",
+    "home": "Peikko Labs — início"
+  },
+  "hero": {
+    "logoAlt": "O troll da Peikko Labs segurando uma poção brilhante",
+    "tagline": "Estúdio pequeno, grandes mundos de pixels.",
+    "lede": "Somos um estúdio de desenvolvimento de jogos pequeno, mas dedicado, baseado em Helsinque, Finlândia. Nossa paixão é criar jogos e mundos com nossas próprias regras, independentes de qualquer pessoa além de nós mesmos. A gente ama isso — venha com a gente nesta aventura."
+  },
+  "games": {
+    "heading": "Nossos jogos",
+    "latest": "Nosso jogo mais recente",
+    "play": "Jogar a demo gratuita",
+    "wishlist": "Adicionar à lista de desejos no Steam",
+    "badges": {
+      "demo": "Demo grátis na Steam",
+      "content": "26 mapas · 5 campanhas",
+      "released": "Lançado",
+      "windows": "Windows",
+      "browser": "Jogue no navegador"
+    },
+    "castlefolk": {
+      "imageAlt": "Um povoado de Castlefolk cercado por florestas, com cavaleiros reunidos no gramado",
+      "tagline": "Um jogo de estratégia em pixel art, tranquilo e relaxante. Construa um reino, comande batalhas em tempo real, navegue para novas costas e enfrente reinos rivais que jogam pelas mesmas regras que você."
+    },
+    "shards": {
+      "imageAlt": "Uma caverna luminosa com cipós pendurados, onde um feiticeiro encapuzado enfrenta uma vespa gigante",
+      "tagline": "Um metroidvania de fantasia sombria sobre um feiticeiro caído."
+    },
+    "watch": {
+      "imageAlt": "Uma floresta em pixel art com pontes e lagoas, onde um herói caminha entre cogumelos azuis",
+      "tagline": "Cuidado com os seus cogumelos!"
+    },
+    "flappy": {
+      "imageAlt": "A tela de título de Flappy Bat Neo com os botões Jogar e Créditos",
+      "tagline": "Um jogo simples no estilo Flappy Bird, estrelado por um morcego."
+    }
+  },
+  "about": {
+    "heading": "Sobre o estúdio",
+    "p1": "Tudo se resume à paixão por fazer jogos. Foi ela que nos trouxe ao desenvolvimento de jogos em 2004 e nunca mais nos largou. Desde então, fizemos muitas dezenas de jogos diferentes, nas mais variadas configurações e em vários estúdios — projetos grandes e pequenos, sérios e divertidos. Cada um deles nos ensinou algo sobre o que torna um jogo um prazer de jogar e sobre o que realmente é preciso para terminar um e colocá-lo diante das pessoas.",
+    "p2": "A história da Peikko Labs em si começou em 2017, quando iniciamos nosso primeiro jogo com esse nome. Na época ele tinha um título um pouco diferente, mas a ideia por trás dele já existia: criar jogos e mundos com nossas próprias regras, do nosso jeito, junto com quem joga. Essa ideia tem sido o fio condutor de tudo o que fizemos desde então.",
+    "p3": "Hoje estamos baseados em Helsinque, Finlândia, e continuamos fazendo o que nos propusemos: jogos que nós mesmos gostaríamos de jogar, em um ritmo honesto e sem pressa. Castlefolk, Shards of Aetherion, Watch your step e Flappy Bat Neo são capítulos dessa história, e ainda não terminamos. Acompanhe-nos nos canais abaixo — vamos adorar saber o que você acha."
+  },
+  "contact": {
+    "heading": "Diga olá",
+    "lede": "Encontre nossos jogos, acompanhe as novidades ou mande uma mensagem.",
+    "steam": "Steam",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "email": "E-mail"
+  },
+  "footer": {
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Esta página também está disponível em {language}.",
+    "switch": "Mudar para {language}",
+    "dismiss": "Dispensar"
+  }
+}

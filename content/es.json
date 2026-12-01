@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Estudio de juegos indie | Peikko Labs",
+    "description": "Peikko Labs es un estudio de juegos independiente de Helsinki, Finlandia. Nuestro último juego es Castlefolk, un juego de estrategia pixel art con demo gratis en Steam.",
+    "ogTitle": "Peikko Labs: estudio de juegos indie",
+    "ogDescription": "Estudio pequeño, grandes mundos de píxeles. Nuestro último juego, Castlefolk, con demo gratis en Steam."
+  },
+  "nav": {
+    "skip": "Saltar al contenido",
+    "main": "Principal",
+    "games": "Juegos",
+    "about": "Sobre nosotros",
+    "contact": "Contacto",
+    "chooseLanguage": "Elige un idioma",
+    "home": "Peikko Labs, inicio"
+  },
+  "hero": {
+    "logoAlt": "El troll de Peikko Labs con una poción brillante",
+    "tagline": "Estudio pequeño, grandes mundos de píxeles.",
+    "lede": "Somos un estudio de desarrollo de videojuegos pequeño pero constante, con sede en Helsinki, Finlandia. Nuestra pasión es crear juegos y mundos con nuestras propias reglas, sin depender de nadie más que de nosotros. Nos encanta: únete a esta aventura."
+  },
+  "games": {
+    "heading": "Nuestros juegos",
+    "latest": "Nuestro último juego",
+    "play": "Jugar la demo gratis",
+    "wishlist": "Añadir a la lista de deseados",
+    "badges": {
+      "demo": "Demo gratis en Steam",
+      "content": "26 mapas · 5 campañas",
+      "released": "Publicado",
+      "windows": "Windows",
+      "browser": "Juega en el navegador"
+    },
+    "castlefolk": {
+      "imageAlt": "Un asentamiento de Castlefolk rodeado de bosque, con caballeros agrupados sobre la hierba",
+      "tagline": "Un relajado juego de estrategia pixel art. Construye un reino, dirige batallas en tiempo real, navega hacia nuevas costas y enfréntate a reinos rivales que juegan con las mismas reglas que tú."
+    },
+    "shards": {
+      "imageAlt": "Una cueva luminosa con enredaderas colgantes, donde un hechicero encapuchado se enfrenta a una avispa gigante",
+      "tagline": "Un metroidvania de fantasía oscura sobre un hechicero caído."
+    },
+    "watch": {
+      "imageAlt": "Un bosque pixel art con puentes y estanques, donde un héroe camina entre setas azules",
+      "tagline": "¡Cuidado con tus setas!"
+    },
+    "flappy": {
+      "imageAlt": "La pantalla de título de Flappy Bat Neo con los botones Jugar y Créditos",
+      "tagline": "Un sencillo juego al estilo Flappy Bird protagonizado por un murciélago."
+    }
+  },
+  "about": {
+    "heading": "Sobre el estudio",
+    "p1": "Todo se reduce a la pasión por hacer juegos. Esa pasión nos trajo al desarrollo de videojuegos en 2004 y nunca nos ha soltado. Desde entonces hemos hecho muchas decenas de juegos distintos, en todo tipo de configuraciones y en varios estudios: proyectos grandes y pequeños, serios y desenfadados. Cada uno nos enseñó algo sobre qué hace que un juego sea un placer y sobre lo que realmente cuesta terminarlo y ponerlo delante de la gente.",
+    "p2": "La historia de Peikko Labs en sí empezó en 2017, cuando comenzamos nuestro primer juego con ese nombre. Entonces se llamaba de forma algo distinta, pero la idea ya estaba ahí: crear juegos y mundos con nuestras propias reglas, a nuestra manera, junto con la gente que juega con ellos. Esa idea ha sido el hilo conductor de todo lo que hemos hecho desde entonces.",
+    "p3": "Hoy trabajamos desde Helsinki, Finlandia, y seguimos haciendo lo que nos propusimos: juegos que nos gustaría jugar, a un ritmo honesto y sin prisas. Castlefolk, Shards of Aetherion, Watch your step y Flappy Bat Neo son capítulos de esa historia, y aún no hemos terminado. Síguenos en los canales de abajo: nos encantaría saber qué opinas."
+  },
+  "contact": {
+    "heading": "Di hola",
+    "lede": "Encuentra nuestros juegos, síguenos o escríbenos.",
+    "steam": "Steam",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "email": "Correo"
+  },
+  "footer": {
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Esta página también está disponible en {language}.",
+    "switch": "Cambiar a {language}",
+    "dismiss": "Descartar"
+  }
+}

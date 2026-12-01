@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Indie-pelistudio | Peikko Labs",
+    "description": "Peikko Labs on itsenäinen pelistudio Helsingistä. Uusin pelimme on Castlefolk, pikselitaiteinen strategiapeli, jonka ilmainen demo on Steamissa.",
+    "ogTitle": "Peikko Labs – indie-pelistudio",
+    "ogDescription": "Pieni studio, suuret pikselimaailmat. Uusin pelimme Castlefolk, ilmainen demo Steamissa."
+  },
+  "nav": {
+    "skip": "Siirry sisältöön",
+    "main": "Päävalikko",
+    "games": "Pelit",
+    "about": "Tietoa",
+    "contact": "Yhteystiedot",
+    "chooseLanguage": "Valitse kieli",
+    "home": "Peikko Labs – etusivu"
+  },
+  "hero": {
+    "logoAlt": "Peikko Labsin peikko pitelemässä hehkuvaa taikajuomaa",
+    "tagline": "Pieni studio, suuret pikselimaailmat.",
+    "lede": "Olemme pieni mutta ahkera pelinkehitysstudio Helsingistä. Intohimomme on luoda pelejä ja maailmoja omilla säännöillämme, riippumatta kenestäkään muusta kuin itsestämme. Rakastamme sitä – tule mukaan seikkailuun."
+  },
+  "games": {
+    "heading": "Pelimme",
+    "latest": "Uusin pelimme",
+    "play": "Pelaa ilmaista demoa",
+    "wishlist": "Lisää Steam-toivelistalle",
+    "badges": {
+      "demo": "Ilmainen demo Steamissa",
+      "content": "26 karttaa · 5 kampanjaa",
+      "released": "Julkaistu",
+      "windows": "Windows",
+      "browser": "Pelaa selaimessa"
+    },
+    "castlefolk": {
+      "imageAlt": "Castlefolk-asutus metsän ympäröimänä, ritarit koottuina nurmelle",
+      "tagline": "Rento pikselitaiteinen strategiapeli. Rakenna valtakunta, komenna reaaliaikaisia taisteluja, purjehdi uusille rannoille ja kohtaa kilpailevat valtakunnat, jotka pelaavat samoilla säännöillä kuin sinä."
+    },
+    "shards": {
+      "imageAlt": "Hehkuva luola, jonka seinillä roikkuu köynnöksiä: huppupäinen velho kohtaa jättiläisampiaisen",
+      "tagline": "Synkkä fantasia-metroidvania langenneesta velhosta."
+    },
+    "watch": {
+      "imageAlt": "Pikselimetsä siltoineen ja lampineen: sankari kulkee sinisten sienien keskellä",
+      "tagline": "Varo sieniäsi!"
+    },
+    "flappy": {
+      "imageAlt": "Flappy Bat Neon aloitusnäyttö Pelaa- ja Tekijät-painikkeineen",
+      "tagline": "Yksinkertainen Flappy Bird -tyylinen peli, jonka tähtenä on lepakko."
+    }
+  },
+  "about": {
+    "heading": "Tietoa studiosta",
+    "p1": "Kaikki lähtee intohimosta pelien tekemiseen. Se toi meidät pelinkehityksen pariin jo vuonna 2004, eikä se ole päästänyt irti. Sen jälkeisinä vuosina olemme tehneet kymmeniä ja taas kymmeniä erilaisia pelejä monenlaisissa kokoonpanoissa ja useissa pelistudioissa – isoja ja pieniä hankkeita, vakavia ja hassuja. Jokainen niistä opetti meille jotain siitä, mikä tekee pelistä ilon pelata ja mitä pelin loppuun saattaminen ja ihmisten eteen tuominen todella vaatii.",
+    "p2": "Peikko Labsin oma tarina alkoi vuonna 2017, kun aloimme tehdä ensimmäistä peliämme tällä nimellä. Sillä oli silloin hieman erilainen nimi, mutta ajatus oli jo olemassa: rakentaa pelejä ja maailmoja omilla säännöillä, omilla ehdoilla, yhdessä niiden kanssa, jotka pelaavat niitä. Se ajatus on kulkenut punaisena lankana läpi kaiken, mitä olemme sen jälkeen tehneet.",
+    "p3": "Tänään toimimme Helsingissä ja teemme yhä sitä, mitä lähdimme tekemään: pelejä, joita itsekin haluaisimme pelata, rehellisellä, kiireettömällä tahdilla. Castlefolk, Shards of Aetherion, Watch your step ja Flappy Bat Neo ovat tämän tarinan lukuja, emmekä ole vielä valmiita. Seuraa meitä alla olevissa kanavissa – haluamme kuulla, mitä mieltä olet."
+  },
+  "contact": {
+    "heading": "Sano hei",
+    "lede": "Löydä pelimme, seuraa kehitystä tai lähetä meille viesti.",
+    "steam": "Steam",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "email": "Sähköposti"
+  },
+  "footer": {
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Tämä sivu on saatavilla myös kielellä {language}.",
+    "switch": "Vaihda kieleen {language}",
+    "dismiss": "Sulje"
+  }
+}

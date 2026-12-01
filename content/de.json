@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Indie-Spielestudio | Peikko Labs",
+    "description": "Peikko Labs ist ein unabhängiges Spielestudio aus Helsinki, Finnland. Unser neuestes Spiel ist Castlefolk, ein Pixel-Art-Strategiespiel mit kostenloser Demo auf Steam.",
+    "ogTitle": "Peikko Labs – Indie-Spielestudio",
+    "ogDescription": "Kleines Studio, große Pixelwelten. Unser neuestes Spiel Castlefolk – mit kostenloser Demo auf Steam."
+  },
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "main": "Hauptnavigation",
+    "games": "Spiele",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "chooseLanguage": "Sprache wählen",
+    "home": "Peikko Labs – Startseite"
+  },
+  "hero": {
+    "logoAlt": "Der Peikko-Labs-Troll mit einem leuchtenden Trank",
+    "tagline": "Kleines Studio, große Pixelwelten.",
+    "lede": "Wir sind ein winziges, aber fleißiges Spieleentwicklungsstudio in Helsinki, Finnland. Unsere Leidenschaft ist es, Spiele und Welten nach unseren eigenen Regeln zu erschaffen – unabhängig von allen außer uns selbst. Wir lieben es – begleite uns auf diesem Abenteuer."
+  },
+  "games": {
+    "heading": "Unsere Spiele",
+    "latest": "Unser neuestes Spiel",
+    "play": "Kostenlose Demo spielen",
+    "wishlist": "Auf Steam merken",
+    "badges": {
+      "demo": "Kostenlose Demo auf Steam",
+      "content": "26 Karten · 5 Kampagnen",
+      "released": "Erschienen",
+      "windows": "Windows",
+      "browser": "Im Browser spielen"
+    },
+    "castlefolk": {
+      "imageAlt": "Eine Castlefolk-Siedlung, von Wald umgeben, mit Rittern auf der Wiese",
+      "tagline": "Ein entspanntes Pixel-Art-Strategiespiel. Baue ein Königreich, führe Echtzeitschlachten, segle zu neuen Ufern und tritt gegen rivalisierende Königreiche an, die nach denselben Regeln spielen wie du."
+    },
+    "shards": {
+      "imageAlt": "Eine leuchtende Höhle mit hängenden Ranken, in der ein Zauberer mit Kapuze einer Riesenwespe gegenübersteht",
+      "tagline": "Ein Dark-Fantasy-Metroidvania über einen gefallenen Zauberer."
+    },
+    "watch": {
+      "imageAlt": "Ein Pixel-Art-Wald mit Brücken und Teichen, in dem ein Held zwischen blauen Pilzen umhergeht",
+      "tagline": "Pass auf deine Pilze auf!"
+    },
+    "flappy": {
+      "imageAlt": "Der Titelbildschirm von Flappy Bat Neo mit den Schaltflächen „Spielen“ und „Credits“",
+      "tagline": "Ein einfaches Spiel im Stil von Flappy Bird – mit einer Fledermaus in der Hauptrolle."
+    }
+  },
+  "about": {
+    "heading": "Über das Studio",
+    "p1": "Alles beginnt mit der Leidenschaft, Spiele zu machen. Sie hat uns 2004 in die Spieleentwicklung geführt und seither nicht mehr losgelassen. In den Jahren danach haben wir viele Dutzend verschiedener Spiele gemacht – in den unterschiedlichsten Konstellationen und in mehreren Spielestudios, große Projekte und kleine, ernste und alberne. Jedes einzelne hat uns etwas darüber beigebracht, was ein Spiel zum Vergnügen macht und was es wirklich braucht, eines fertigzustellen und den Menschen vorzulegen.",
+    "p2": "Die Geschichte von Peikko Labs selbst begann 2017, als wir an unserem ersten Spiel unter diesem Namen zu arbeiten begannen. Es hieß damals noch etwas anders, aber die Idee dahinter war schon da: Spiele und Welten nach eigenen Regeln zu bauen, zu unseren eigenen Bedingungen, gemeinsam mit den Menschen, die sie spielen. Diese Idee ist der rote Faden in allem, was wir seitdem gemacht haben.",
+    "p3": "Heute sind wir in Helsinki, Finnland, zu Hause und tun weiterhin, was wir uns vorgenommen haben: Spiele machen, die wir selbst gern spielen würden – in einem ehrlichen, unhektischen Tempo. Castlefolk, Shards of Aetherion, Watch your step und Flappy Bat Neo sind Kapitel dieser Geschichte, und wir sind noch nicht fertig. Folge uns auf den Kanälen unten – wir freuen uns zu hören, was du denkst."
+  },
+  "contact": {
+    "heading": "Sag Hallo",
+    "lede": "Finde unsere Spiele, folge uns oder schreib uns eine Nachricht.",
+    "steam": "Steam",
+    "itch": "itch.io",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "email": "E-Mail"
+  },
+  "footer": {
+    "rights": "© {year} Peikko Labs"
+  },
+  "langBanner": {
+    "text": "Diese Seite gibt es auch auf {language}.",
+    "switch": "Zu {language} wechseln",
+    "dismiss": "Ausblenden"
+  }
+}
