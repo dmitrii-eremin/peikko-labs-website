@@ -422,6 +422,79 @@ a {
   }
 }
 
+/* Second project: full width too, so it is hard to miss, but lower than the featured card,
+   mirrored, and in its own game's navy, gold and rust. */
+@font-face {
+  font-family: "Ashgrove Pixel";
+  src: url("fonts/ashgrove-pixel.woff2") format("woff2");
+  font-display: swap;
+}
+.game--second {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  background: #1f233f;
+  border-color: #3e436c;
+}
+.game--second:hover,
+.game--second:focus-within {
+  border-color: #ffc71b;
+}
+.game--second .game__shot {
+  order: 2;
+  height: 100%;
+  min-height: 0;
+  border-bottom: 0;
+  border-left: 3px solid #3e436c;
+}
+.game--second .game__body {
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1.25rem 1.5rem;
+}
+.game--second .game__title {
+  font-family: "Ashgrove Pixel", var(--font-display);
+  font-size: 24px; /* multiples of the font's 12px grid */
+  line-height: 1.2;
+}
+.game--second .game__title a,
+.game--second .game__eyebrow {
+  color: #ffc71b;
+}
+.game--second .game__tagline {
+  color: #f9e6cf;
+  font-size: 1rem;
+}
+.game--second .badge {
+  border-color: #ffc71b;
+  color: #ffc71b;
+}
+.btn--rust {
+  background: #b8411d;
+  border-color: #b8411d;
+  color: #fff;
+}
+.btn--rust:hover {
+  background: #a53a1a;
+  border-color: #cf5834;
+  color: #fff;
+}
+.game--second .btn--light:hover {
+  background: #343854;
+  border-color: #ffc71b;
+}
+@media (max-width: 720px) {
+  .game--second {
+    grid-template-columns: 1fr;
+  }
+  .game--second .game__shot {
+    order: 0;
+    height: auto;
+    border-left: 0;
+    border-bottom: 3px solid #3e436c;
+  }
+}
+
 /* ---------- about ---------- */
 
 .about p {
@@ -460,6 +533,11 @@ a {
 }
 .foot a {
   color: var(--potion);
+}
+.foot__games {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
 }
 
 /* ---------- small screens ---------- */

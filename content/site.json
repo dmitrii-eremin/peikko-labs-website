@@ -2,6 +2,7 @@
   "_comment": "Language-independent configuration. Translated copy lives in content/<lang>.json. Run: node tools/gen.mjs",
   "origin": "https://peikkolabs.com",
   "castlefolkOrigin": "https://castlefolk.peikkolabs.com",
+  "ashgroveOrigin": "https://ashgrove.peikkolabs.com",
   "defaultLang": "en",
   "languages": [
     {
@@ -63,6 +64,7 @@
     "email": "mailto:peikko.labs@gmail.com",
     "castlefolkSteam": "https://store.steampowered.com/app/5251590/",
     "castlefolkDemo": "https://store.steampowered.com/app/5393060/",
+    "ashgroveItch": "https://peikko-labs.itch.io/the-ashgrove-debt",
     "shards": "https://peikko-labs.itch.io/shards-of-aetherion",
     "watch": "https://peikko-labs.itch.io/watch-your-step",
     "flappy": "https://peikko-labs.itch.io/flappy-bat-neo"

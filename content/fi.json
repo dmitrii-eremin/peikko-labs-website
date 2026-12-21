@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Indie-pelistudio | Peikko Labs",
-    "description": "Peikko Labs on itsenäinen pelistudio Helsingistä. Uusin pelimme on Castlefolk, pikselitaiteinen strategiapeli, jonka ilmainen demo on Steamissa.",
+    "description": "Peikko Labs on itsenäinen pelistudio Helsingistä. Uusin pelimme on Castlefolk, pikselitaiteinen strategiapeli, jonka ilmainen demo on Steamissa. Seuraavaksi tulossa: The Ashgrove Debt, kodikas fantasiatoimintaroolipeli.",
     "ogTitle": "Peikko Labs – indie-pelistudio",
-    "ogDescription": "Pieni studio, suuret pikselimaailmat. Uusin pelimme Castlefolk, ilmainen demo Steamissa."
+    "ogDescription": "Pieni studio, suuret pikselimaailmat. Uusin pelimme Castlefolk, ilmainen demo Steamissa. Seuraavaksi tulossa: The Ashgrove Debt, kodikas fantasiatoimintaroolipeli."
   },
   "nav": {
     "skip": "Siirry sisältöön",
@@ -29,7 +29,9 @@
       "content": "26 karttaa · 5 kampanjaa",
       "released": "Julkaistu",
       "windows": "Windows",
-      "browser": "Pelaa selaimessa"
+      "browser": "Pelaa selaimessa",
+      "development": "Varhaisessa kehityksessä",
+      "testBuild": "Ilmainen itch.iossa"
     },
     "castlefolk": {
       "imageAlt": "Castlefolk-asutus metsän ympäröimänä, ritarit koottuina nurmelle",
@@ -46,13 +48,20 @@
     "flappy": {
       "imageAlt": "Flappy Bat Neon aloitusnäyttö Pelaa- ja Tekijät-painikkeineen",
       "tagline": "Yksinkertainen Flappy Bird -tyylinen peli, jonka tähtenä on lepakko."
+    },
+    "next": "Seuraavaksi tulossa",
+    "download": "Lataa ilmainen testiversio",
+    "more": "Tietoa pelistä",
+    "ashgrove": {
+      "imageAlt": "Luminen tori täynnä kojuja pelissä The Ashgrove Debt",
+      "tagline": "Kodikas fantasiaroolipeli, jossa viljellään ja rakennetaan, yksin tai 1–4 pelaajan yhteistyössä. Perheesi jätti sinulle enemmän kuin maatilan."
     }
   },
   "about": {
     "heading": "Tietoa studiosta",
     "p1": "Kaikki lähtee intohimosta pelien tekemiseen. Se toi meidät pelinkehityksen pariin jo vuonna 2004, eikä se ole päästänyt irti. Sen jälkeisinä vuosina olemme tehneet kymmeniä ja taas kymmeniä erilaisia pelejä monenlaisissa kokoonpanoissa ja useissa pelistudioissa – isoja ja pieniä hankkeita, vakavia ja hassuja. Jokainen niistä opetti meille jotain siitä, mikä tekee pelistä ilon pelata ja mitä pelin loppuun saattaminen ja ihmisten eteen tuominen todella vaatii.",
     "p2": "Peikko Labsin oma tarina alkoi vuonna 2017, kun aloimme tehdä ensimmäistä peliämme tällä nimellä. Sillä oli silloin hieman erilainen nimi, mutta ajatus oli jo olemassa: rakentaa pelejä ja maailmoja omilla säännöillä, omilla ehdoilla, yhdessä niiden kanssa, jotka pelaavat niitä. Se ajatus on kulkenut punaisena lankana läpi kaiken, mitä olemme sen jälkeen tehneet.",
-    "p3": "Tänään toimimme Helsingissä ja teemme yhä sitä, mitä lähdimme tekemään: pelejä, joita itsekin haluaisimme pelata, rehellisellä, kiireettömällä tahdilla. Castlefolk, Shards of Aetherion, Watch your step ja Flappy Bat Neo ovat tämän tarinan lukuja, emmekä ole vielä valmiita. Seuraa meitä alla olevissa kanavissa – haluamme kuulla, mitä mieltä olet."
+    "p3": "Tänään toimimme Helsingissä ja teemme yhä sitä, mitä lähdimme tekemään: pelejä, joita itsekin haluaisimme pelata, rehellisellä, kiireettömällä tahdilla. Castlefolk, The Ashgrove Debt, Shards of Aetherion, Watch your step ja Flappy Bat Neo ovat tämän tarinan lukuja, emmekä ole vielä valmiita. Seuraa meitä alla olevissa kanavissa – haluamme kuulla, mitä mieltä olet."
   },
   "contact": {
     "heading": "Sano hei",

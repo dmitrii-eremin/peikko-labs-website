@@ -169,6 +169,7 @@ function buildContext(lang) {
     canonical: urlFor(lang),
     ogLocale: OG_LOCALE[lang.code],
     rights: fmt(t.footer.rights, { year }),
+    ashgroveUrl: `${site.ashgroveOrigin}/${pathFor(lang)}`,
     /** The same-language page of the Castlefolk site (it uses the same /<code>/ paths). */
     castlefolkUrl: `${site.castlefolkOrigin}/${pathFor(lang)}`,
     otherLangs: langs.map((l) => ({

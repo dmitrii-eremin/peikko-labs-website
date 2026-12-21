@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Studio di giochi indie | Peikko Labs",
-    "description": "Peikko Labs è uno studio di giochi indipendente con sede a Helsinki, in Finlandia. Il nostro ultimo gioco è Castlefolk, uno strategico in pixel art con demo gratuita su Steam.",
+    "description": "Peikko Labs è uno studio di giochi indipendente con sede a Helsinki, in Finlandia. Il nostro ultimo gioco è Castlefolk, uno strategico in pixel art con demo gratuita su Steam. In arrivo: The Ashgrove Debt, un action RPG fantasy e rilassante.",
     "ogTitle": "Peikko Labs — studio di giochi indie",
-    "ogDescription": "Piccolo studio, grandi mondi di pixel. Il nostro ultimo gioco, Castlefolk, con demo gratuita su Steam."
+    "ogDescription": "Piccolo studio, grandi mondi di pixel. Il nostro ultimo gioco, Castlefolk, con demo gratuita su Steam. In arrivo: The Ashgrove Debt, un action RPG fantasy e rilassante."
   },
   "nav": {
     "skip": "Vai al contenuto",
@@ -29,7 +29,9 @@
       "content": "26 mappe · 5 campagne",
       "released": "Uscito",
       "windows": "Windows",
-      "browser": "Gioca nel browser"
+      "browser": "Gioca nel browser",
+      "development": "In sviluppo iniziale",
+      "testBuild": "Gratis su itch.io"
     },
     "castlefolk": {
       "imageAlt": "Un insediamento di Castlefolk circondato dalla foresta, con cavalieri radunati sul prato",
@@ -46,13 +48,20 @@
     "flappy": {
       "imageAlt": "La schermata del titolo di Flappy Bat Neo con i pulsanti Gioca e Crediti",
       "tagline": "Un semplice gioco alla Flappy Bird con un pipistrello protagonista."
+    },
+    "next": "In arrivo",
+    "download": "Scarica la prova gratuita",
+    "more": "Scopri il gioco",
+    "ashgrove": {
+      "imageAlt": "Un mercato innevato pieno di bancarelle in The Ashgrove Debt",
+      "tagline": "Un action RPG fantasy e rilassante con agricoltura e costruzione, da soli o in cooperativa da 1 a 4 giocatori. La tua famiglia ti ha lasciato più di una fattoria."
     }
   },
   "about": {
     "heading": "Chi siamo",
     "p1": "Tutto si riduce alla passione per fare giochi. È stata lei a portarci nello sviluppo di videogiochi nel 2004, e da allora non ci ha più lasciati. Negli anni abbiamo realizzato molte decine di giochi diversi, nelle configurazioni più varie e in diversi studi — progetti grandi e piccoli, seri e scherzosi. Ognuno ci ha insegnato qualcosa su ciò che rende un gioco un piacere da giocare e su ciò che serve davvero per finirne uno e metterlo davanti alle persone.",
     "p2": "La storia di Peikko Labs vera e propria è iniziata nel 2017, quando abbiamo avviato il nostro primo gioco con questo nome. All'epoca aveva un titolo leggermente diverso, ma l'idea era già lì: costruire giochi e mondi con le nostre regole, alle nostre condizioni, insieme a chi li gioca. Quell'idea è il filo conduttore di tutto ciò che abbiamo fatto da allora.",
-    "p3": "Oggi siamo di base a Helsinki, in Finlandia, e continuiamo a fare ciò che ci eravamo prefissati: giochi a cui vorremmo giocare noi stessi, con un ritmo onesto e senza fretta. Castlefolk, Shards of Aetherion, Watch your step e Flappy Bat Neo sono capitoli di quella storia, e non abbiamo ancora finito. Seguici sui canali qui sotto — ci farebbe piacere sapere cosa ne pensi."
+    "p3": "Oggi siamo di base a Helsinki, in Finlandia, e continuiamo a fare ciò che ci eravamo prefissati: giochi a cui vorremmo giocare noi stessi, con un ritmo onesto e senza fretta. Castlefolk, The Ashgrove Debt, Shards of Aetherion, Watch your step e Flappy Bat Neo sono capitoli di quella storia, e non abbiamo ancora finito. Seguici sui canali qui sotto — ci farebbe piacere sapere cosa ne pensi."
   },
   "contact": {
     "heading": "Dì ciao",
