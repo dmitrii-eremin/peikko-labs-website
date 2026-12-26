@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Studio de jeux indépendant | Peikko Labs",
-    "description": "Peikko Labs est un studio de jeux indépendant basé à Helsinki, en Finlande. Notre dernier jeu : Castlefolk, un jeu de stratégie en pixel art avec démo gratuite sur Steam. Prochainement : The Ashgrove Debt, un action-RPG de fantasy chaleureuse.",
+    "description": "Peikko Labs est un studio de jeux indépendant basé à Helsinki, en Finlande. Notre dernier jeu : The Ashgrove Debt, un action-RPG de fantasy chaleureuse en début de développement. Nous proposons aussi Castlefolk, un jeu de stratégie en pixel art avec démo gratuite sur Steam.",
     "ogTitle": "Peikko Labs — studio de jeux indépendant",
-    "ogDescription": "Petit studio, grands mondes en pixels. Notre dernier jeu, Castlefolk, avec démo gratuite sur Steam. Prochainement : The Ashgrove Debt, un action-RPG de fantasy chaleureuse."
+    "ogDescription": "Petit studio, grands mondes en pixels. Notre dernier jeu : The Ashgrove Debt, un action-RPG de fantasy chaleureuse. Et aussi Castlefolk, avec démo gratuite sur Steam."
   },
   "nav": {
     "skip": "Aller au contenu",
@@ -31,7 +31,7 @@
       "windows": "Windows",
       "browser": "Jouable dans le navigateur",
       "development": "En début de développement",
-      "testBuild": "Gratuit sur itch.io"
+      "price": "5,99 $ sur itch.io"
     },
     "castlefolk": {
       "imageAlt": "Une colonie de Castlefolk entourée de forêt, avec des chevaliers rassemblés dans l’herbe",
@@ -49,11 +49,11 @@
       "imageAlt": "L'écran-titre de Flappy Bat Neo avec les boutons Jouer et Crédits",
       "tagline": "Un jeu simple dans l'esprit de Flappy Bird, avec une chauve-souris pour héroïne."
     },
-    "next": "Prochainement",
-    "download": "Télécharger la version de test",
+    "strategy": "Notre jeu de stratégie",
+    "download": "Se le procurer sur itch.io",
     "more": "Découvrir le jeu",
     "ashgrove": {
-      "imageAlt": "Un marché enneigé plein d’étals dans The Ashgrove Debt",
+      "imageAlt": "Couverture de The Ashgrove Debt : de jour, une fermière fait la récolte ; de nuit, un épéiste affronte des gobelins",
       "tagline": "Un action-RPG de fantasy chaleureuse avec agriculture et construction, en solo ou en coopération de 1 à 4 joueurs. Votre famille vous a légué plus qu’une ferme."
     }
   },
@@ -61,7 +61,7 @@
     "heading": "À propos du studio",
     "p1": "Tout part d'une passion : faire des jeux. C'est elle qui nous a amenés au développement de jeux dès 2004, et elle ne nous a plus lâchés. Depuis, nous avons réalisé plusieurs dizaines de jeux différents, dans toutes sortes de configurations et dans plusieurs studios — de gros projets comme de petits, sérieux comme loufoques. Chacun nous a appris quelque chose sur ce qui rend un jeu agréable à jouer, et sur ce qu'il faut vraiment pour en terminer un et le mettre entre les mains des gens.",
     "p2": "L'histoire de Peikko Labs proprement dite a commencé en 2017, quand nous avons lancé notre premier jeu sous ce nom. Il s'appelait alors un peu autrement, mais l'idée était déjà là : créer des jeux et des mondes avec nos propres règles, à notre façon, avec ceux qui y jouent. Cette idée est le fil conducteur de tout ce que nous avons fait depuis.",
-    "p3": "Aujourd'hui, nous sommes installés à Helsinki, en Finlande, et nous continuons à faire ce que nous nous étions promis : des jeux auxquels nous aimerions jouer, à un rythme honnête et sans précipitation. Castlefolk, The Ashgrove Debt, Shards of Aetherion, Watch your step et Flappy Bat Neo sont autant de chapitres de cette histoire, et nous n'avons pas fini. Suivez-nous sur les canaux ci-dessous — nous serions ravis de savoir ce que vous en pensez."
+    "p3": "Aujourd'hui, nous sommes installés à Helsinki, en Finlande, et nous continuons à faire ce que nous nous étions promis : des jeux auxquels nous aimerions jouer, à un rythme honnête et sans précipitation. The Ashgrove Debt, Castlefolk, Shards of Aetherion, Watch your step et Flappy Bat Neo sont autant de chapitres de cette histoire, et nous n'avons pas fini. Suivez-nous sur les canaux ci-dessous — nous serions ravis de savoir ce que vous en pensez."
   },
   "contact": {
     "heading": "Dites bonjour",

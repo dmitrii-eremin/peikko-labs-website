@@ -46,12 +46,13 @@ system fonts via `:lang(ru)` / `:lang(ja)` in `studio.css`.
 ## Game cards
 
 Each game is a `<li class="game">` in the `#games` list of [tools/template.html](tools/template.html), with a
-2:1 cover at `static/img/games/<slug>/cover.webp` (735x368; Castlefolk uses its own
-`overview-thumb.webp` and wordmark). To add a game, copy a card in the template, add its copy
-under `games.<key>` in **every** language file, add the cover and the URL in `site.json`. Castlefolk, the main game, is the full-width featured card; The Ashgrove Debt, the second
-project, is a lower full-width card in its own colours (`.game--second`, title in the
-Ashgrove Pixel font copied from its site). The rest sit three per row and reflow on narrow
-screens. Each card is one link (the title link is stretched over it).
+cover in `static/img/games/<slug>/` (the small cards use a 2:1 `cover.webp`, 735x368). To add a game, copy a card
+in the template, add its copy under `games.<key>` in **every** language file, add the cover and the URL in
+`site.json`. The two main games are full-width featured cards of the same size: **The Ashgrove Debt first**, in its
+own colours (`.game--ashgrove`, title in the Ashgrove Pixel font copied from its site, cover is the itch.io cover
+at 945x750), then Castlefolk (`overview-thumb.webp` and wordmark, cropped to the same shape). The rest sit three
+per row and reflow on narrow screens. The Ashgrove Debt's price (`games.badges.price`) follows its itch.io page.
+Each card is one link (the title link is stretched over it).
 
 Currently: Castlefolk, The Ashgrove Debt, Shards of Aetherion, Watch your step and Flappy Bat Neo (the last
 three link to their pages on `peikko-labs.itch.io`; The Ashgrove Debt links to its own site,

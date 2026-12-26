@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Estudio de juegos indie | Peikko Labs",
-    "description": "Peikko Labs es un estudio de juegos independiente de Helsinki, Finlandia. Nuestro último juego es Castlefolk, un juego de estrategia pixel art con demo gratis en Steam. Lo próximo: The Ashgrove Debt, un RPG de acción de fantasía acogedora.",
+    "description": "Peikko Labs es un estudio de juegos independiente de Helsinki, Finlandia. Nuestro último juego es The Ashgrove Debt, un RPG de acción de fantasía acogedora en desarrollo temprano. También es nuestro Castlefolk, un juego de estrategia pixel art con demo gratis en Steam.",
     "ogTitle": "Peikko Labs: estudio de juegos indie",
-    "ogDescription": "Estudio pequeño, grandes mundos de píxeles. Nuestro último juego, Castlefolk, con demo gratis en Steam. Lo próximo: The Ashgrove Debt, un RPG de acción de fantasía acogedora."
+    "ogDescription": "Estudio pequeño, grandes mundos de píxeles. Nuestro último juego, The Ashgrove Debt, un RPG de acción de fantasía acogedora. Y además Castlefolk, con demo gratis en Steam."
   },
   "nav": {
     "skip": "Saltar al contenido",
@@ -31,7 +31,7 @@
       "windows": "Windows",
       "browser": "Juega en el navegador",
       "development": "En desarrollo temprano",
-      "testBuild": "Gratis en itch.io"
+      "price": "5,99 $ en itch.io"
     },
     "castlefolk": {
       "imageAlt": "Un asentamiento de Castlefolk rodeado de bosque, con caballeros agrupados sobre la hierba",
@@ -49,11 +49,11 @@
       "imageAlt": "La pantalla de título de Flappy Bat Neo con los botones Jugar y Créditos",
       "tagline": "Un sencillo juego al estilo Flappy Bird protagonizado por un murciélago."
     },
-    "next": "Lo próximo",
-    "download": "Descargar la prueba gratuita",
+    "strategy": "Nuestro juego de estrategia",
+    "download": "Consíguelo en itch.io",
     "more": "Sobre el juego",
     "ashgrove": {
-      "imageAlt": "Un mercado nevado lleno de puestos en The Ashgrove Debt",
+      "imageAlt": "Portada de The Ashgrove Debt: de día, una granjera recoge la cosecha; de noche, un espadachín se enfrenta a los goblins",
       "tagline": "Un RPG de acción de fantasía acogedora con granja y construcción, en solitario o en cooperativo de 1 a 4 jugadores. Tu familia te dejó algo más que una granja."
     }
   },
@@ -61,7 +61,7 @@
     "heading": "Sobre el estudio",
     "p1": "Todo se reduce a la pasión por hacer juegos. Esa pasión nos trajo al desarrollo de videojuegos en 2004 y nunca nos ha soltado. Desde entonces hemos hecho muchas decenas de juegos distintos, en todo tipo de configuraciones y en varios estudios: proyectos grandes y pequeños, serios y desenfadados. Cada uno nos enseñó algo sobre qué hace que un juego sea un placer y sobre lo que realmente cuesta terminarlo y ponerlo delante de la gente.",
     "p2": "La historia de Peikko Labs en sí empezó en 2017, cuando comenzamos nuestro primer juego con ese nombre. Entonces se llamaba de forma algo distinta, pero la idea ya estaba ahí: crear juegos y mundos con nuestras propias reglas, a nuestra manera, junto con la gente que juega con ellos. Esa idea ha sido el hilo conductor de todo lo que hemos hecho desde entonces.",
-    "p3": "Hoy trabajamos desde Helsinki, Finlandia, y seguimos haciendo lo que nos propusimos: juegos que nos gustaría jugar, a un ritmo honesto y sin prisas. Castlefolk, The Ashgrove Debt, Shards of Aetherion, Watch your step y Flappy Bat Neo son capítulos de esa historia, y aún no hemos terminado. Síguenos en los canales de abajo: nos encantaría saber qué opinas."
+    "p3": "Hoy trabajamos desde Helsinki, Finlandia, y seguimos haciendo lo que nos propusimos: juegos que nos gustaría jugar, a un ritmo honesto y sin prisas. The Ashgrove Debt, Castlefolk, Shards of Aetherion, Watch your step y Flappy Bat Neo son capítulos de esa historia, y aún no hemos terminado. Síguenos en los canales de abajo: nos encantaría saber qué opinas."
   },
   "contact": {
     "heading": "Di hola",

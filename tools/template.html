@@ -83,12 +83,31 @@
       <h2 class="section__title" id="gamesHeading">{{t.games.heading}}</h2>
 
       <ul class="games">
-        <li class="game game--featured">
+        <li class="game game--featured game--ashgrove">
+          <img class="game__shot" src="{{base}}static/img/games/the-ashgrove-debt/cover.webp"
+               alt="{{t.games.ashgrove.imageAlt}}"
+               width="945" height="750" decoding="async">
+          <div class="game__body">
+            <p class="game__eyebrow">{{t.games.latest}}</p>
+            <h3 class="game__title"><a href="{{ashgroveUrl}}" lang="en">The Ashgrove Debt</a></h3>
+            <p class="game__tagline">{{t.games.ashgrove.tagline}}</p>
+            <div class="game__foot">
+              <span class="badge">{{t.games.badges.development}}</span>
+              <span class="badge">{{t.games.badges.price}}</span>
+            </div>
+            <div class="game__actions">
+              <a class="btn btn--rust" href="{{site.urls.ashgroveItch}}" target="_blank" rel="noopener">{{t.games.download}}</a>
+              <a class="btn btn--light" href="{{ashgroveUrl}}">{{t.games.more}}</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="game game--featured game--castlefolk">
           <img class="game__shot" src="{{base}}static/img/games/castlefolk/overview-thumb.webp"
                alt="{{t.games.castlefolk.imageAlt}}"
                width="735" height="478" decoding="async">
           <div class="game__body">
-            <p class="game__eyebrow">{{t.games.latest}}</p>
+            <p class="game__eyebrow">{{t.games.strategy}}</p>
             <h3 class="game__title"><a href="{{castlefolkUrl}}"><img class="game__logo" src="{{base}}static/img/games/castlefolk/wordmark.webp" alt="Castlefolk" width="381" height="140"></a></h3>
             <p class="game__tagline">{{t.games.castlefolk.tagline}}</p>
             <div class="game__foot">
@@ -98,25 +117,6 @@
             <div class="game__actions">
               <a class="btn btn--primary" href="{{site.urls.castlefolkDemo}}" target="_blank" rel="noopener">{{t.games.play}}</a>
               <a class="btn btn--light" href="{{site.urls.castlefolkSteam}}" target="_blank" rel="noopener">{{t.games.wishlist}}</a>
-            </div>
-          </div>
-        </li>
-
-        <li class="game game--second">
-          <img class="game__shot" src="{{base}}static/img/games/the-ashgrove-debt/cover.webp"
-               alt="{{t.games.ashgrove.imageAlt}}"
-               width="735" height="368" decoding="async">
-          <div class="game__body">
-            <p class="game__eyebrow">{{t.games.next}}</p>
-            <h3 class="game__title"><a href="{{ashgroveUrl}}" lang="en">The Ashgrove Debt</a></h3>
-            <p class="game__tagline">{{t.games.ashgrove.tagline}}</p>
-            <div class="game__foot">
-              <span class="badge">{{t.games.badges.development}}</span>
-              <span class="badge">{{t.games.badges.testBuild}}</span>
-            </div>
-            <div class="game__actions">
-              <a class="btn btn--rust" href="{{site.urls.ashgroveItch}}" target="_blank" rel="noopener">{{t.games.download}}</a>
-              <a class="btn btn--light" href="{{ashgroveUrl}}">{{t.games.more}}</a>
             </div>
           </div>
         </li>
@@ -191,7 +191,7 @@
 <footer class="foot">
   <div class="wrap foot__inner">
     <p>{{rights}}</p>
-    <p class="foot__games"><a href="{{castlefolkUrl}}">Castlefolk &#8599;</a> <a href="{{ashgroveUrl}}">The Ashgrove Debt &#8599;</a></p>
+    <p class="foot__games"><a href="{{ashgroveUrl}}">The Ashgrove Debt &#8599;</a> <a href="{{castlefolkUrl}}">Castlefolk &#8599;</a></p>
   </div>
 </footer>
 
